@@ -1,6 +1,7 @@
 ---
 layout: project
-title: 03 Automobile Air-Conditioning System
+title: Automobile Air-Conditioning System
+order: 3
 description: Thermodynamic Cycle Analysis for ENGRD 2210
 technologies: [LaTeX, Markdown]
 image: /assets/images/2026-automobile-ac/ac-cycle.png

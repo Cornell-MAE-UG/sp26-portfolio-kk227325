@@ -1,6 +1,7 @@
 ---
 layout: project
-title: 01 Macadamia Nut Nut Cracker Design
+title: Macadamia Nut Nut Cracker Design
+order: 1
 description: Mechanism Analysis for ENGRD 2020
 technologies: [LaTeX, Markdown]
 image: /assets/images/2026-macadamia-nut/macadamia-problem.png

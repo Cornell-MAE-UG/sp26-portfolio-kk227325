@@ -10,7 +10,7 @@ permalink: /projects/
 
 <div class="gallery-container">
 <div class="project-gallery">
-    {% for project in site.projects %}
+    {% for project in site.projects | sort: 'order' %}
       <div class="gallery-item">
         <a href="{{ project.url | relative_url }}">
           <img src="{{ project.thumbnail | relative_url }}" alt="{{ project.title }}" />
