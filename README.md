@@ -33,6 +33,27 @@ Below is a table of contents of <a href="{{ "/projects/" | relative_url }}">my p
   </tbody>
 </table>
 
+### Fall 2026
+
+<table class="table table-bordered" style="width: 100%; border-collapse: collapse;">
+  <thead>
+    <tr class="table-light">
+      <th style="padding: 12px; width: 55%;">Course</th>
+      <th style="padding: 12px; width: 45%;">Project</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 12px;"><b>ENGRD 2210 Thermodynamics</b></td>
+      <td style="padding: 12px;">Automobile Air-Conditioning System Analysis</td>
+    </tr>
+    <tr>
+      <td style="padding: 12px;"><b>MAE 2030 Dynamics</b></td>
+      <td style="padding: 12px;">TBD</td>
+    </tr>
+  </tbody>
+</table>
+
 ### AutoBoat
 
 <table class="table table-bordered" style="width: 100%; border-collapse: collapse;">
