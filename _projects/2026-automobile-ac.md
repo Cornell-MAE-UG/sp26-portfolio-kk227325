@@ -22,3 +22,5 @@ We make the following assumptions:
   <li>Compressor isentropic efficiency is <b>μ_c=75%</b> for both refrigerants</li>
   <li>Negligible changes in kinetic and potential energy</li>
 </ul>
+
+In addition, we will abide by the following design requirements which apply to both the original R-134a system and the new R-1234yf system.

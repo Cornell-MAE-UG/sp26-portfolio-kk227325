@@ -23,7 +23,6 @@ collections:
     output: true
   projects:
     output: true
-    sort_by: order
     permalink: /:collection/:path/
   projects2:
     output: true
