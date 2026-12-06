@@ -53,7 +53,7 @@ The results from the R-134a baseline are known and listed below:
 | Compressor power | 1.79 kW |
 | Cooling coefficient of performance | 3.63 |
 | Condenser heat rejection | 8.29 kW |
-| Compressor inlet volumne flow | 10.19 m<sup>3</sup>/h |
+| Compressor inlet volume flow | 10.19 m<sup>3</sup>/h |
 | Compressor pressure ratio | 3.64 |
 {: style="width: 70%; margin: 20px auto;"}
 
@@ -108,22 +108,64 @@ $$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{269.8500-206.5003}{366.5150-206.5003} = 
 
 Next, we will use the known isentropic efficiency of the condenser to determine the enthalpy of state 2.
 
-We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is h<sub>2s</sub> = 388.5875 kJ/kg (actually, contrary to the T-s diagram, 2s actually lies under the vapor dome). Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
+We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is $h_<sub>{2s} = 388.5875 \text{ }\frac{\text{kJ}}{\text{kg}}$ (actually, contrary to the initial T-s diagram, 2s actually lies under the vapor dome). Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
 
-$$h_2 = h_1 + \frac{h_{2s}-h_1}{\eta_c} = 366.5200+\frac{388.5878-366.5200}{0.75} = 395.9433 \frac{\text{kJ}}{\text{kg}}$$
+$$h_2 = h_1 + \frac{h_{2s}-h_1}{\eta_c} = 366.5200+\frac{388.5875-366.5200}{0.75} = 395.9433 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
 We can summarize the results from above in the following table.
 
 **Table 3: Property Values**
 
-| <b>State</b> | Description | P (bar abs) | T (°C) | h (kJ/kg) |
+| State | Description | P (bar abs) | T (°C) | h (kJ/kg) |
 | :---: | :---: | :---: | :---: | :---: |
-| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.52 |
-| 2s | Isentropic compressor outlet | 13.02 | 50 | 366.5200 |
+| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.5200 |
+| 2s | Isentropic compressor outlet | 13.02 | 50 | 388.5875 |
 | 2 | Actual compressor outlet, condenser inlet | 13.02 | - | 395.9433 |
 | 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.8500 |
 | 4 | Expansion-valve outlet, evaporator inlet | 3.73 | 5 | 269.8500 |
-{: style="width: 70%; margin: 20px auto;"}
+{: style="width: 100%; margin: 20px auto;"}
 
+Also, as we saw that state 2s actually lies under the vapor dome, the T-s diagram can be revised as follows:
+<figure>
+  <p align="center">
+    <img src="{{ site.baseurl }}/assets/images/2026-automobile-ac/ac-T-s-rev.png" alt="ac-T-s-rev" width="300" />
+    <figcaption align="center"><b>Figure 4: Revised T-s diagram</b></figcaption>
+  </p>
+</figure>
+
+**Part C: Calculate R-1234yf system performance**
+
+Now that we have the thermodynamic information of the refrigerant at all four states, we can calculate system performance metrics to compare with the old refrigerant.
+
+Refrigeration effect: $q_e = h_1-h_4 = 366.5200-269.8500 = 96.6700 \text{ }\frac{\text{kJ}}{\text{kg}}$
+
+Required refrigerant mass flow rate: $\dot{m} = \frac{\dot{Q}_e}{q_e} = \frac{6.50\text{ kW}}{96.67 \text{ }\frac{\text{kJ}}{\text{kg}}}=0.06724 \text{ }\frac{\text{kg}}{\text{s}}$
+
+Compressor power: $\dot{W}_c=\dot{m}(h_2-h_1)=0.06724(395.9433-366.5200)=1.978\text{ kW}$
+
+Cooling COP: $COP_R=\frac{\dot{Q}_e}{\dot{W}_c}=\frac{6.50\text{ kW}}{1.978\text{ kW}}=3.285$
+
+Condenser heat-rejection rate: $\dot{Q}_c=\dot{Q}_e+\dot{W}_c=6.50+1.978=8.478\text{ kW}$
+
+Compressor inlet volumetric flow rate: $V_1=\dot{m}v_1=0.06724\text{ }\frac{\text{kg}}{\text{s}}\cdot 0.0482\text{ }\frac{\text{m}^3}{\text{kg}} \cdot\frac{3600\text{ s}}{1\text{ h}}= 11.67\text{ }\frac{\text{m}^3}{\text{h}}$
+
+Compressor pressure ratio: $\frac{P_3}{P_1}=\frac{13.02\text{ bars}}{3.73\text{ bars}} = 3.49$
+
+These results are summarized in the table below:
+**Table 4: R-134a and R-1234yf System Performance Summary**
+
+| Quantity | R-134a | R-1234yf |
+| :---: | :---: | :---: |
+| Evaporator pressure (absolute, bars) | 3.626 | 3.73
+| Condenser pressure (absolute, bars) | 13.189 | 13.02
+| Refrigeration effect per unit mass (kJ/kg) | 129.20 | 96.6700 |
+| Refrigerant mass flow rate (kg/s) | 0.05031 | 0.06724
+| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.9433 |
+| Compressor power (kW) | 1.79 | 1.978 |
+| Cooling coefficient of performance | 3.63 | 3.285 |
+| Condenser heat rejection (kW) | 8.29 | 8.478 |
+| Compressor inlet volume flow (m<sup>3</sup>/h) | 10.19 | 11.67
+| Compressor pressure ratio | 3.64 | 3.49
+{: style="width: 100%; margin: 20px auto;"}
 
 [^1]: American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2025). 2025 ASHRAE handbook: Fundamentals (SI ed.). ASHRAE.
