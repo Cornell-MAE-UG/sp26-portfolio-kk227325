@@ -3,9 +3,9 @@ layout: project
 title: Automobile Air-Conditioning System
 order: 3
 description: Thermodynamic Cycle Analysis for ENGRD 2210
-technologies: [LaTeX, Markdown]
-image: /assets/images/2026-automobile-ac/ac-cycle.png
-caption: "Figure 1: Vapor-compression Refrigeration Cycle"
+technologies: [Microsoft Excel, LaTeX, Markdown]
+image: /assets/images/2026-automobile-ac/ac-schematic.png
+caption: "Figure 1: Vapor-compression refrigeration cycle"
 thumbnail: /assets/images/2026-automobile-ac/ac-cover.png
 mathjax: true
 ---
@@ -32,7 +32,7 @@ In addition, we will abide by the following design requirements which apply to b
 | Evaporator cooling capacity, $\dot{Q}_e$ | 6.50 kW|
 | Evaporator saturation temperature, $T_e$ | 5°C |
 | Condenser saturation temperature, $T_c$ | 50°C |
-{: style="width: 70%; margin: 20px auto;"}
+{: style="width: 70%; margin-bottom: 20px; margin: auto;"}
 
 The results from the R-134a baseline are known and listed below:
 
@@ -50,7 +50,7 @@ The results from the R-134a baseline are known and listed below:
 | Condenser heat rejection | 8.29 kW |
 | Compressor inlet volumne flow | 10.19 m<sup>3</sup>/h |
 | Compressor pressure ratio | 3.64 |
-{: style="width: 70%; margin: 20px auto;"}
+{: style="width: 70%; margin-bottom: 20px; margin: auto;"}
 
 Now, we will calculate the same metrics from table 2 for a refrigeration system using R-1234yf instead of R-134a. To enable useful comparison, we will use the same cooling capacity under the same temperature conditions, as detailed in table 1.
 
@@ -59,13 +59,13 @@ We will use the numbering of states as labelled in the following schematic and T
 
 <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; align-items: flex-start;">
   <figure style="margin: 0; text-align: center;">
-    <img src="{{ site.baseurl }}/assets/images/2026-automobile-ac/ac-schematic.png" alt="Vapor-compression schematic" height="200" />
-    <figcaption><b>Figure 2: Vapor-compression refrigeration cycle schematic</b></figcaption>
+    <img src="{{ site.baseurl }}/assets/images/2026-automobile-ac/ac-cycle.png" alt="Vapor-compression schematic" height="200" />
+    <figcaption><b>Figure 2: Refrigeration cycle schematic</b></figcaption>
   </figure>
   
   <figure style="margin: 0; text-align: center;">
     <img src="{{ site.baseurl }}/assets/images/2026-automobile-ac/ac-T-S.png" alt="T-S diagram" height="200" />
-    <figcaption><b>Figure 3: T-S diagram</b></figcaption>
+    <figcaption><b>Figure 3: T-s diagram</b></figcaption>
   </figure>
 </div>
 
@@ -77,7 +77,48 @@ Since we are given the operating temperatures for the evaporator and condenser, 
 
 <ol type="1">
   <li>State 1: R-1234yf is a saturated vapor at 5°C, corresponding to a pressure of <b>3.73 bars</b></li>
-  <li>State 2: R-1234yf is a saturated vapor at 5°C, corresponding to a pressure of <b>3.73 bars</b></li>
+  <li>State 3: R-1234yf is a saturated liquid at 50°C, corresponding to a pressure of <b>13.02 bars</b></li>
 </ol>
+
+**Part B: Determine the four thermodynamic states**
+
+To determine the properties of the refrigerant at all four states, we will first need more values from the R-1234yf tables for our known states 1 and 3.
+
+<ul>
+  <li>State 1: (saturated vapor, 5°C)</li>
+  <ul>
+      <li>h<sub>1</sub> = 366.5200 kJ/kg</li>
+      <li>s<sub>1</sub> = 1.5987 kJ/kgK</li>
+      <li>v<sub>1</sub> = 0.0482 m^3/kg</li>
+  </ul>
+  <li>State 3: (saturated liquid, 50°C)</li>
+  <ul>
+      <li>h<sub>3</sub> = 269.8500 kJ/kg</li>
+  </ul>
+</ul>
+
+Since our expansion valve is isenthalpic, we know that $h_4 = h_3 = 269.8500$. We know that state 4 is at the same pressure as state 1, 3.73 bars, so we can determine the quality of the refrigerant at state 4:
+
+$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{269.8500-206.5003}{366.5150-206.5003} = 0.39590$
+
+Next, we will use the known isentropic efficiency of the condenser to determine the enthalpy of state 2.
+
+We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is h<sub>2s</sub> = 388.5875 kJ/kg (actually, contrary to the T-s diagram, 2s actually lies under the vapor dome). Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
+
+$h2 = h1 + \frac{h_{2s}-h_1}{\eta_e} = 366.5200+\frac{388.5878-366.5200}{0.75} = 395.9433 \frac{\text{kJ}}{\text{kg}}$
+
+We can summarize the results from above in the following table.
+
+**Table 3: Property Values**
+
+| <b>State</b> | Description | P (bar abs) | T (°C) | h (kJ/kg) |
+| :---: | :---: | :---: | :---: | :---: |
+| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.52 |
+| 2s | Isentropic compressor outlet | 13.02 | 50 | 366.5200 |
+| 2 | Actual compressor outlet, condenser inlet | 13.02 | - | 395.9433 |
+| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.8500 |
+| 4 | Expansion-valve outlet, evaporator inlet | 3.73 | 5 | 269.8500 |
+{: style="width: 70%; margin-bottom: 20px; margin: auto;"}
+
 
 [^1]: American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2025). 2025 ASHRAE handbook: Fundamentals (SI ed.). ASHRAE.
