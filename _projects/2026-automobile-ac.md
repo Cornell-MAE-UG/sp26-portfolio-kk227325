@@ -108,7 +108,7 @@ $$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{269.8500-206.5003}{366.5150-206.5003} = 
 
 Next, we will use the known isentropic efficiency of the condenser to determine the enthalpy of state 2.
 
-We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is $h_<sub>{2s} = 388.5875 \text{ }\frac{\text{kJ}}{\text{kg}}$ (actually, contrary to the initial T-s diagram, 2s actually lies under the vapor dome). Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
+We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is $h_{2s} = 388.5875 \text{ }\frac{\text{kJ}}{\text{kg}}$ (actually, contrary to the initial T-s diagram, 2s actually lies under the vapor dome). Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
 
 $$h_2 = h_1 + \frac{h_{2s}-h_1}{\eta_c} = 366.5200+\frac{388.5875-366.5200}{0.75} = 395.9433 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
@@ -152,6 +152,7 @@ Compressor inlet volumetric flow rate: $V_1=\dot{m}v_1=0.06724\text{ }\frac{\tex
 Compressor pressure ratio: $\frac{P_3}{P_1}=\frac{13.02\text{ bars}}{3.73\text{ bars}} = 3.49$
 
 These results are summarized in the table below:
+
 **Table 4: R-134a and R-1234yf System Performance Summary**
 
 | Quantity | R-134a | R-1234yf |
