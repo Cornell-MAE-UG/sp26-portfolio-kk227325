@@ -1,9 +1,9 @@
 ---
 layout: project
-title: FA26 Racquetball Launcher/Water Gun
+title: FA26 Racquetball Launcher and Water Gun Nozzle Mount
 description: AutoBoat Documentation for FA26
 technologies: [SOLIDWORKS, BambuStudio]
-thumbnail: /assets/images/2026-racquetball-launcher/motor_enclosure.JPG
+thumbnail: /assets/images/2026-racquetball-launcher/racquetball-watergun.png
 mathjax: true
 ---
 
