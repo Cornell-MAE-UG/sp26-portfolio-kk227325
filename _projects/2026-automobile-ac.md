@@ -4,11 +4,16 @@ title: Automobile Air-Conditioning System
 order: 3
 description: Thermodynamic Cycle Analysis for ENGRD 2210
 technologies: [Microsoft Excel, LaTeX, Markdown]
-image: /assets/images/2026-automobile-ac/ac-schematic.png
-caption: "Figure 1: Vapor-compression refrigeration cycle"
 thumbnail: /assets/images/2026-automobile-ac/ac-cover.png
 mathjax: true
 ---
+
+<figure>
+  <p align="center">
+    <img src="{{ site.baseurl }}/assets/images/2026-automobile-ac/ac-schematic.png" alt="ac-schematic" width="400" />
+    <figcaption align="center"><b>Figure 1: Vapor-compression refrigeration cycle</b></figcaption>
+  </p>
+</figure>
 
 A manufacturer wishes to replace R-134a with R-1234yf in an automobile air-conditioning system that uses a conventional vapor-compression refrigeration cycle. This project employs thermodynamics concepts to compare the performance of using R-1234yf to the baseline of R-134a.
 

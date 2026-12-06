@@ -4,11 +4,16 @@ title: Two-story Building Model
 order: 2
 description: Numerical Simulation and Computation for ENGRD 3200
 technologies: [Python, Markdown]
-image: /assets/images/2026-two-story-building-model/tsbm-problem.png
-caption: "Figure 1: Two-story Building Model"
 thumbnail: /assets/images/2026-two-story-building-model/tsbm-problem.png
 mathjax: true
 ---
+
+<figure>
+  <p align="center">
+    <img src="{{ site.baseurl }}/assets/images/2026-two-story-building-model/tsbm-problem.png" alt="two-story building model" width="400" />
+    <figcaption align="center"><b>Figure 1: Two-story Building Model</b></figcaption>
+  </p>
+</figure>
 
 This project uses a passive two-story building model to model the effect of an earthquake on a structure, employing various numerical analysis tools.
 
