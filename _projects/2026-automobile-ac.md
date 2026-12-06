@@ -24,7 +24,7 @@ We make the following assumptions:
   <li>Zero suction superheat</li>
   <li>Zero liquid subcooling</li>
   <li>Isenthalpic expansion valve</li>
-  <li>Compressor isentropic efficiency is <b>μ<sub>c</sub>=75%</b> for both refrigerants</li>
+  <li>Compressor isentropic efficiency is <b>μ<sub>c</sub> = 75%</b> for both refrigerants</li>
   <li>Negligible changes in kinetic and potential energy</li>
 </ul>
 
@@ -37,7 +37,7 @@ In addition, we will abide by the following design requirements which apply to b
 | Evaporator cooling capacity, $\dot{Q}_e$ | 6.50 kW|
 | Evaporator saturation temperature, $T_e$ | 5°C |
 | Condenser saturation temperature, $T_c$ | 50°C |
-{: style="width: 70%; margin-bottom: 20px; margin: auto;"}
+{: style="width: 70%; margin: 20px auto;"}
 
 The results from the R-134a baseline are known and listed below:
 
@@ -55,7 +55,7 @@ The results from the R-134a baseline are known and listed below:
 | Condenser heat rejection | 8.29 kW |
 | Compressor inlet volumne flow | 10.19 m<sup>3</sup>/h |
 | Compressor pressure ratio | 3.64 |
-{: style="width: 70%; margin-bottom: 20px; margin: auto;"}
+{: style="width: 70%; margin: 20px auto;"}
 
 Now, we will calculate the same metrics from table 2 for a refrigeration system using R-1234yf instead of R-134a. To enable useful comparison, we will use the same cooling capacity under the same temperature conditions, as detailed in table 1.
 
@@ -80,10 +80,10 @@ We will use the numbering of states as labelled in the following schematic and T
 
 Since we are given the operating temperatures for the evaporator and condenser, we can find the pressure of the refrigerant for each. For all calculations in this page, we will use values from Chemours Opteon YF SI property tables[^1].
 
-<ol type="1">
+<ul>
   <li>State 1: R-1234yf is a saturated vapor at 5°C, corresponding to a pressure of <b>3.73 bars</b></li>
   <li>State 3: R-1234yf is a saturated liquid at 50°C, corresponding to a pressure of <b>13.02 bars</b></li>
-</ol>
+</ul>
 
 **Part B: Determine the four thermodynamic states**
 
@@ -92,25 +92,25 @@ To determine the properties of the refrigerant at all four states, we will first
 <ul>
   <li>State 1: (saturated vapor, 5°C)</li>
   <ul>
-      <li>h<sub>1</sub> = 366.5200 kJ/kg</li>
-      <li>s<sub>1</sub> = 1.5987 kJ/kgK</li>
-      <li>v<sub>1</sub> = 0.0482 m^3/kg</li>
+      <b><li>h<sub>1</sub> = 366.5200 kJ/kg</li></b>
+      <b><li>s<sub>1</sub> = 1.5987 kJ/kg•K</li></b>
+      <b><li>v<sub>1</sub> = 0.0482 m<sup>3</sup>/kg</li></b>
   </ul>
   <li>State 3: (saturated liquid, 50°C)</li>
   <ul>
-      <li>h<sub>3</sub> = 269.8500 kJ/kg</li>
+      <b><li>h<sub>3</sub> = 269.8500 kJ/kg</li></b>
   </ul>
 </ul>
 
 Since our expansion valve is isenthalpic, we know that $h_4 = h_3 = 269.8500$. We know that state 4 is at the same pressure as state 1, 3.73 bars, so we can determine the quality of the refrigerant at state 4:
 
-$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{269.8500-206.5003}{366.5150-206.5003} = 0.39590$
+$$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{269.8500-206.5003}{366.5150-206.5003} = 0.39590$$
 
 Next, we will use the known isentropic efficiency of the condenser to determine the enthalpy of state 2.
 
 We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is h<sub>2s</sub> = 388.5875 kJ/kg (actually, contrary to the T-s diagram, 2s actually lies under the vapor dome). Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
 
-$h2 = h1 + \frac{h_{2s}-h_1}{\eta_e} = 366.5200+\frac{388.5878-366.5200}{0.75} = 395.9433 \frac{\text{kJ}}{\text{kg}}$
+$$h_2 = h_1 + \frac{h_{2s}-h_1}{\eta_c} = 366.5200+\frac{388.5878-366.5200}{0.75} = 395.9433 \frac{\text{kJ}}{\text{kg}}$$
 
 We can summarize the results from above in the following table.
 
@@ -123,7 +123,7 @@ We can summarize the results from above in the following table.
 | 2 | Actual compressor outlet, condenser inlet | 13.02 | - | 395.9433 |
 | 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.8500 |
 | 4 | Expansion-valve outlet, evaporator inlet | 3.73 | 5 | 269.8500 |
-{: style="width: 70%; margin-bottom: 20px; margin: auto;"}
+{: style="width: 70%; margin: 20px auto;"}
 
 
 [^1]: American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2025). 2025 ASHRAE handbook: Fundamentals (SI ed.). ASHRAE.

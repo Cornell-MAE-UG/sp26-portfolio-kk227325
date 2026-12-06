@@ -10,7 +10,7 @@ mathjax: true
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-macadamia-nut/macadamia-problem.png" alt="nut-cracker" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-macadamia-nut/macadamia-problem.png" alt="nut-cracker" width="800" />
     <figcaption align="center"><b>Figure 1: Nut cracker</b></figcaption>
   </p>
 </figure>
