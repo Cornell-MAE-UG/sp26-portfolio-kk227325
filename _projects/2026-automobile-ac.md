@@ -34,6 +34,7 @@ In addition, we will abide by the following design requirements which apply to b
 | Condenser saturation temperature, $T_c$ | 50°C |
 {: style="width: 70%; margin: auto;"}
 
+
 The results from the R-134a baseline are known and listed below:
 
 **Table 2: R-134a Baseline Summary**
@@ -52,7 +53,37 @@ The results from the R-134a baseline are known and listed below:
 | Compressor pressure ratio | 3.64 |
 {: style="width: 70%; margin: auto;"}
 
+
 Now, we will calculate the same metrics from table 2 for a refrigeration system using R-1234yf instead of R-134a. To enable useful comparison, we will use the same cooling capacity under the same temperature conditions, as detailed in table 1.
+
+We will use the numbering of states as labelled in the following schematic and T-S diagram.
+
+<figure>
+  <p align="center">
+    <img src="{{ site.baseurl }}/assets/images/2026-automobile-ac/ac-schematic.png" alt="schematic" width="300" />
+    <figcaption align="center"><b>Figure 2: Vapor-compression refrigeration cycle schematic</b></figcaption>
+  </p>
+</figure>
+
+
+<figure>
+  <p align="center">
+    <img src="{{ site.baseurl }}/assets/images/2026-automobile-ac/ac-T-S.png" alt="schematic" width="300" />
+    <figcaption align="center"><b>Figure 3: T-S diagram</b></figcaption>
+  </p>
+</figure>
+
+<div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; align-items: flex-start;">
+  <figure style="margin: 0; text-align: center;">
+    <img src="{{ site.baseurl }}/assets/images/2026-automobile-ac/ac-schematic.png" alt="Vapor-compression schematic" width="300" />
+    <figcaption><b>Figure 2: Vapor-compression refrigeration cycle schematic</b></figcaption>
+  </figure>
+  
+  <figure style="margin: 0; text-align: center;">
+    <img src="{{ site.baseurl }}/assets/images/2026-automobile-ac/ac-T-S.png" alt="T-S diagram" width="300" />
+    <figcaption><b>Figure 3: T-S diagram</b></figcaption>
+  </figure>
+</div>
 
 ***
 
@@ -60,6 +91,6 @@ Now, we will calculate the same metrics from table 2 for a refrigeration system 
 
 Since we are given the operating temperatures for the evaporator and condenser, we can find the pressure of the refrigerant for each. For all calculations in this page, we will use values from Chemours Opteon YF SI property tables[^1].
 
-
+1) At the evaporator, R-1234yf is a saturated vapor at 5°C, 
 
 [^1]: American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2025). 2025 ASHRAE handbook: Fundamentals (SI ed.). ASHRAE.
