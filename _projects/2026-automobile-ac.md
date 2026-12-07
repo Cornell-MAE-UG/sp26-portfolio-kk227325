@@ -119,15 +119,48 @@ $$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{(269.8500-206.5003) \text{ }\frac{\text{
 
 Next, we will use the known isentropic efficiency of the condenser to determine the enthalpy of state 2.
 
-We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is $h_{2s} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$ (actually, contrary to the initial T-s diagram, 2s actually lies under the vapor dome). The linear interpolation steps for h<sub>2s</sub> are summarized in the table and equation below:
+We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is $h_{2s} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$ (actually, contrary to the initial T-s diagram, we find that 2s lies under the vapor dome since the enthalpy value is lower than h<sub>g</sub> at 13.02 bars). The linear interpolation steps for h<sub>2s</sub> are summarized in the table and equation below:
 
 **Table 4: Linear Interpolation for h<sub>2s</sub>**
 
-| P (bar) | T (°C) | h<sub>f</sub> (kJ/kg) | h<sub>g</sub> (kJ/kg) | s<sub>f</sub> (kJ/(kg•K)) | s<sub>g</sub> (kJ/(kg•K)) |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 13.00 | 49.92 | 269.7354 | 391.9461 | 1.2309 | 1.6092 |
-| 13.02 | 49.988 | 269.8327 | 391.9738 | 1.2311 | 1.6092 |
-| 13.20 | 50.56 | 270.7084 | 392.2233 | 1.2338 | 1.6093 |
+<table>
+  <thead>
+    <tr>
+      <th>P (bar)</th>
+      <th>T (°C)</th>
+      <th>h<sub>f</sub> (kJ/kg)</th>
+      <th>h<sub>g</sub> (kJ/kg)</th>
+      <th>s<sub>f</sub> (kJ/(kg•K))</th>
+      <th>s<sub>g</sub> (kJ/(kg•K))</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">13.00</td>
+      <td align="center">49.92</td>
+      <td align="center">269.7354</td>
+      <td align="center">391.9461</td>
+      <td align="center">1.2309</td>
+      <td align="center">1.6092</td>
+    </tr>
+    <tr style="background-color: #fff3cd;">
+      <td align="center">13.02</td>
+      <td align="center">49.988</td>
+      <td align="center">269.8327</td>
+      <td align="center">391.9738</td>
+      <td align="center">1.2311</td>
+      <td align="center">1.6092</td>
+    </tr>
+    <tr>
+      <td align="center">13.20</td>
+      <td align="center">50.56</td>
+      <td align="center">270.7084</td>
+      <td align="center">392.2233</td>
+      <td align="center">1.2338</td>
+      <td align="center">1.6093</td>
+    </tr>
+  </tbody>
+</table>
 
 $$h_{2s} = h_f+\frac{s_{2s}-s_f}{s_g-s_f}\cdot(h_g-h_f)$$
 
@@ -141,7 +174,7 @@ Lastly, by linear interpolation (and table 4), we can find that $T_2=53.262\text
 
 *Calculations for T<sub>2</sub> (state 2: 13.02 bar):*
 
-$h(13.02\text{ bar, }55\text{°C}) = \frac{(13.02-13)\text{ bar}}{(14-13) \text{ bar}}\cdot(h(14\text{ bar})-h(13\text{ bar}))+h(13\text{ bar})$
+$$h(13.02\text{ bar, }55\text{°C}) = \frac{(13.02-13)\text{ bar}}{(14-13) \text{ bar}}\cdot(h(14\text{ bar})-h(13\text{ bar}))+h(13\text{ bar})$$
 
 $$=0.02\cdot(395.80-398.30)+398.30=398.05 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
