@@ -127,7 +127,7 @@ We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s}
 | 13.02 | 49.988 | 269.8327 | 391.9738 | 1.2311 | 1.6092 |
 | 13.20 | 50.56 | 270.7084 | 392.2233 | 1.2338 | 1.6093 |
 
-$h_{2s} = h_f+\frac{s_{2s}-s_f}{s_g-s_f}\cdot(h_g-h_f) = 269.8327 + \frac{1.5987-1.2311}{1.6092-1.2311}*(391.9738-269.8327) = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$
+$$h_{2s} = h_f+\frac{s_{2s}-s_f}{s_g-s_f}\cdot(h_g-h_f) = 269.8327 + \frac{1.5987-1.2311}{1.6092-1.2311}*(391.9738-269.8327) = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
 Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
 
@@ -137,13 +137,13 @@ Lastly, by linear interpolation (and table 4), we can find that $T_2=53.262\text
 
 *Calculations for T<sub>2</sub>:*
 
-h at 55°C: $\frac{13.02-13\text{ bar}}{14-13 \text{ bar}}\cdot(h(14\text{ bar, }55\text{°C})-h(13\text{ bar, }55\text{°C})+h(13\text{ bar, }55\text{°C})=0.02\cdot(395.80-398.30)+398.30=398.05 \text{ }\frac{\text{kJ}}{\text{kg}}$
+h at 55°C: $$\frac{13.02-13\text{ bar}}{14-13 \text{ bar}}\cdot(h(14\text{ bar, }55\text{°C})-h(13\text{ bar, }55\text{°C})+h(13\text{ bar, }55\text{°C})=0.02\cdot(395.80-398.30)+398.30=398.05 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
-$\Rightarrow T_2=49.988+\frac{h_2-h(49.988\text{°C})}{h(55\text{°C})-h(49.988\text{ °C})}\cdot(55-49.988\text{°C})=53.262\text{°C}$
+$$\Rightarrow T_2=49.988+\frac{h_2-h(49.988\text{°C})}{h(55\text{°C})-h(49.988\text{ °C})}\cdot(55-49.988\text{°C})=53.262\text{°C}$$
 
 We can summarize the results from above in the following table.
 
-**Table 4: R-1234yf Property Values**
+**Table 5: R-1234yf Property Values**
 
 | State | Description | P (bar abs) | T (°C) | h (kJ/kg) |
 | :---: | :---: | :---: | :---: | :---: |
@@ -182,7 +182,7 @@ Compressor pressure ratio: $\frac{P_3}{P_1}=\frac{13.02\text{ bars}}{3.73\text{ 
 
 These results are summarized in the table below:
 
-**Table 5: R-134a and R-1234yf System Performance Summary**
+**Table 6: R-134a and R-1234yf System Performance Summary**
 
 | Quantity | R-134a | R-1234yf |
 | :---: | :---: | :---: |
@@ -207,26 +207,25 @@ To achieve the same cooling of 6.50 kW at the same operating temperatures of 5°
 
 The calculations for the above metrics are below:
 
-% change, refrigerant mass flow: $\frac{0.06724-0.05031}{0.05031} = 33.65\text{%}$
+% change, refrigerant mass flow: $\frac{0.06724-0.05031}{0.05031} = 33.65\%$
 
-% change, compressor inlet volumetric flow: $\frac{11.67-10.19}{10.19} = 14.52\text{%}$
+% change, compressor inlet volumetric flow: $\frac{11.67-10.19}{10.19} = 14.52\%$
 
-% change, compressor power: $\frac{1.98-1.79}{1.79} = 10.5\text{%}$
+% change, compressor power: $\frac{1.98-1.79}{1.79} = 10.5\%$
 
-% change, cooling coefficient of performance: $\frac{3.285-3.63}{3.63} = -11.0\text{%}$
+% change, cooling coefficient of performance: $\frac{3.285-3.63}{3.63} = -11.0\%$
 
-% change, condenser heat-rejection: $\frac{8.478-8.29}{8.29} = 2.27\text{%}$
+% change, condenser heat-rejection: $\frac{8.478-8.29}{8.29} = 2.27\%$
 
-% change, evaporator pressure: $\frac{3.73-3.626}{3.626} = 2.87\text{%}$
+% change, evaporator pressure: $\frac{3.73-3.626}{3.626} = 2.87\%$
 
-% change, condenser pressure: $\frac{13.02-13.189}{13.189} = -1.28\text{%}$
+% change, condenser pressure: $\frac{13.02-13.189}{13.189} = -1.28\%$
 
-% change, maximum compressor outlet temperature: $\frac{53.262-61.078}{61.078} = -12.8\text{%}$
+% change, maximum compressor outlet temperature: $\frac{53.262-61.078}{61.078} = -12.8\%$
 
 In particular, it should be noted that the compressor and expansion valve may have to be redesigned to be larger to allow for the increased mass flow and the increased compressor displacement for the new refrigerant. However, the structural material of the compressor and condenser should not need to be changed because given our fixed condenser saturation temperature of 50°C, the temperature at the compressor outlet/condenser inlet is actually lower.
 
 Overall, the change to R-1234yf is driven by its lower global warming potential (GWP) of 4, whereas R-134a has a much higher GWP of 1,430. Although R-1234yf is flammable and has slight drawbacks due to a lower COP and increased mass flow rate, these negatives are strongly outweighed by its climate-friendly nature, making it a significantly better alternative while also satisfying federal regulations.[^2]
-
 
 [^1]: American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2025). 2025 ASHRAE handbook: Fundamentals (SI ed.). ASHRAE.
 [^2]: U.S. Environmental Protection Agency. (2013). New climate-friendly motor vehicle air conditioning refrigerants (Publication No. 430-F-13-041). https://www.epa.gov/sites/default/files/2015-08/documents/new_climate-friendly_motor_vehicle_air_conditioning_refrigerants.pdf
