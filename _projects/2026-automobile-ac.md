@@ -170,7 +170,7 @@ $$ = 269.8327  \text{ }\frac{\text{kJ}}{\text{kg}}+ \frac{1.5987-1.2311 \text{ }
 
 Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
 
-$$h_2 = h_1 + \frac{h_{2s}-h_1}{\eta_c} = 366.5200+\frac{388.5875-366.5200}{0.75} = 395.9433 \text{ }\frac{\text{kJ}}{\text{kg}}$$
+$$h_2 = h_1 + \frac{h_{2s}-h_1}{\eta_c} = 366.5200+\frac{388.5829-366.5200}{0.75} = 395.9372 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
 Lastly, by linear interpolation (and table 4), we can find that $T_2=53.262\text{°C}$.
 
@@ -189,8 +189,8 @@ We can summarize the results from above in the following table.
 | State | Description | P<sub>abs</sub> (bar) | T (°C) | h (kJ/kg) |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.5200 |
-| 2s | Isentropic compressor outlet | 13.02 | 50 | 388.5875 |
-| 2 | Actual compressor outlet, condenser inlet | 13.02 | 53.262 | 395.9433 |
+| 2s | Isentropic compressor outlet | 13.02 | 50 | 388.5829 |
+| 2 | Actual compressor outlet, condenser inlet | 13.02 | 53.262 | 395.9372 |
 | 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.8500 |
 | 4 | Expansion-valve outlet, evaporator inlet | 3.73 | 5 | 269.8500 |
 {: style="width: 100%; margin: 20px auto;"}
@@ -211,9 +211,9 @@ Refrigeration effect: $q_e = h_1-h_4 = 366.5200-269.8500 = 96.6700 \text{ }\frac
 
 Required refrigerant mass flow rate: $\dot{m} = \frac{\dot{Q}_e}{q_e} = \frac{6.50\text{ kW}}{96.67 \text{ }\frac{\text{kJ}}{\text{kg}}}=0.06724 \text{ }\frac{\text{kg}}{\text{s}}$
 
-Compressor power: $\dot{W}_c=\dot{m}(h_2-h_1)=0.06724(395.9433-366.5200)=1.978\text{ kW}$
+Compressor power: $\dot{W}_c=\dot{m}(h_2-h_1)=0.06724(395.9372-366.5200)=1.978\text{ kW}$
 
-Cooling COP: $COP_R=\frac{\dot{Q}_e}{\dot{W}_c}=\frac{6.50\text{ kW}}{1.978\text{ kW}}=3.285$
+Cooling COP: $COP_R=\frac{\dot{Q}_e}{\dot{W}_c}=\frac{6.50\text{ kW}}{1.978\text{ kW}}=3.286$
 
 Condenser heat-rejection rate: $\dot{Q}_c=\dot{Q}_e+\dot{W}_c=6.50+1.978=8.478\text{ kW}$
 
@@ -232,9 +232,9 @@ These results are summarized in the table below:
 | Evaporator pressure (absolute, bars) | 61.078 | 53.262 |
 | Refrigeration effect per unit mass (kJ/kg) | 129.20 | 96.6700 |
 | Refrigerant mass flow rate (kg/s) | 0.05031 | 0.06724
-| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.9433 |
+| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.9372 |
 | Compressor power (kW) | 1.79 | 1.978 |
-| Cooling coefficient of performance | 3.63 | 3.285 |
+| Cooling coefficient of performance | 3.63 | 3.286 |
 | Condenser heat rejection (kW) | 8.29 | 8.478 |
 | Compressor inlet volume flow (m<sup>3</sup>/h) | 10.19 | 11.67 |
 | Compressor pressure ratio | 3.64 | 3.49 |
@@ -254,7 +254,7 @@ The calculations for the above metrics are below:
 
 % change, compressor power: $\frac{1.98-1.79}{1.79} = 10.5\%$
 
-% change, cooling coefficient of performance: $\frac{3.285-3.63}{3.63} = -11.0\%$
+% change, cooling coefficient of performance: $\frac{3.286-3.63}{3.63} = -11.0\%$
 
 % change, condenser heat-rejection: $\frac{8.478-8.29}{8.29} = 2.27\%$
 
