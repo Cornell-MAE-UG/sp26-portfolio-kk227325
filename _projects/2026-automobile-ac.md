@@ -113,15 +113,16 @@ To determine the properties of the refrigerant at all four states, we will first
   </ul>
 </ul>
 
-Since our expansion valve is isenthalpic, we know that $h_4 = h_3 = 269.8500 \text{ }\frac{\text{kJ}}{\text{kg}$. We know that state 4 is at the same pressure as state 1, 3.73 bars, so we can determine the quality of the refrigerant at state 4:
+Since our expansion valve is isenthalpic, we know that $h_4 = h_3 = 269.8500 \text{ }\frac{\text{kJ}}{\text{kg}}$. We know that state 4 is at the same pressure as state 1, 3.73 bars, so we can determine the quality of the refrigerant at state 4:
 
-$$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{(269.8500-206.5003) \text{ }\frac{\text{kJ}}{\text{kg}}{(366.5150-206.5003) \text{ }\frac{\text{kJ}}{\text{kg}} = 0.39590$$
+$$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{(269.8500-206.5003) \text{ }\frac{\text{kJ}}{\text{kg}} (366.5150-206.5003) \text{ }\frac{\text{kJ}}{\text{kg}} = 0.39590$$
 
 Next, we will use the known isentropic efficiency of the condenser to determine the enthalpy of state 2.
 
 We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is $h_{2s} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$ (actually, contrary to the initial T-s diagram, 2s actually lies under the vapor dome). The linear interpolation steps for h<sub>2s</sub> are summarized in the table and equation below:
 
 **Table 4: Linear Interpolation for h<sub>2s</sub>**
+
 | P (bar) | T (°C) | h<sub>f</sub> (kJ/kg) | h<sub>g</sub> (kJ/kg) | s<sub>f</sub> (kJ/(kg•K)) | s<sub>g</sub> (kJ/(kg•K)) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 13.00 | 49.92 | 269.7354 | 391.9461 | 1.2309 | 1.6092 |
@@ -130,7 +131,7 @@ We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s}
 
 $$h_{2s} = h_f+\frac{s_{2s}-s_f}{s_g-s_f}\cdot(h_g-h_f)$$
 
-$$ = 269.8327  \text{ }\frac{\text{kJ}}{\text{kg}+ \frac{1.5987-1.2311 \text{ }\frac{\text{kJ}}{\text{kg•K}}{1.6092-1.2311 \text{ }\frac{\text{kJ}}{\text{kg•K}}*(391.9738-269.8327) \text{ }\frac{\text{kJ}}{\text{kg} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$$
+$$ = 269.8327  \text{ }\frac{\text{kJ}}{\text{kg}}+ \frac{1.5987-1.2311 \text{ }\frac{\text{kJ}}{\text{kg•K}}}{1.6092-1.2311 \text{ }\frac{\text{kJ}}{\text{kg•K}}}*(391.9738-269.8327) \text{ }\frac{\text{kJ}}{\text{kg}} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
 Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
 
@@ -148,7 +149,7 @@ We can summarize the results from above in the following table.
 
 **Table 5: R-1234yf Property Values**
 
-| State | Description | P (bar abs) | T (°C) | h (kJ/kg) |
+| State | Description | P<sub>abs</sub> (bar) | T (°C) | h (kJ/kg) |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.5200 |
 | 2s | Isentropic compressor outlet | 13.02 | 50 | 388.5875 |
