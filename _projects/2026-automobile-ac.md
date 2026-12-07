@@ -121,7 +121,7 @@ Next, we will use the known isentropic efficiency of the condenser to determine 
 
 We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is $h_{2s} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$ (actually, contrary to the initial T-s diagram, we find that 2s lies under the vapor dome since the enthalpy value is lower than h<sub>g</sub> at 13.02 bars). The linear interpolation steps for h<sub>2s</sub> are summarized in the table and equation below:
 
-**Table 4: Linear Interpolation for h<sub>2s</sub>**
+**Table 4: Linear interpolation for saturated R-1234yf at 13.02 bars**
 
 <table>
   <thead>
@@ -162,9 +162,11 @@ We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s}
   </tbody>
 </table>
 
+Using the interpolated values for 13.02 bars (the yellow highlighted row in table 4), we can find h<sub>2s</sub>:
+
 $$h_{2s} = h_f+\frac{s_{2s}-s_f}{s_g-s_f}\cdot(h_g-h_f)$$
 
-$$ = 269.8327  \text{ }\frac{\text{kJ}}{\text{kg}}+ \frac{1.5987-1.2311 \text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}}{1.6092-1.2311 \text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}}*(391.9738-269.8327) \text{ }\frac{\text{kJ}}{\text{kg}} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$$
+$$ = 269.8327  \text{ }\frac{\text{kJ}}{\text{kg}}+ \frac{1.5987-1.2311 \text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}}{1.6092-1.2311 \text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}}\cdot(391.9738-269.8327) \text{ }\frac{\text{kJ}}{\text{kg}} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
 Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
 
