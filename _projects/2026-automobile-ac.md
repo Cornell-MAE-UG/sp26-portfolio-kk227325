@@ -115,7 +115,7 @@ To determine the properties of the refrigerant at all four states, we will first
 
 Since our expansion valve is isenthalpic, we know that $h_4 = h_3 = 269.8500 \text{ }\frac{\text{kJ}}{\text{kg}}$. We know that state 4 is at the same pressure as state 1, 3.73 bars, so we can determine the quality of the refrigerant at state 4:
 
-$$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{(269.8500-206.5003) \text{ }\frac{\text{kJ}}{\text{kg}} (366.5150-206.5003) \text{ }\frac{\text{kJ}}{\text{kg}} = 0.39590$$
+$$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{(269.8500-206.5003) \text{ }\frac{\text{kJ}}{\text{kg}}}{(366.5150-206.5003) \text{ }\frac{\text{kJ}}{\text{kg}}} = 0.39590$$
 
 Next, we will use the known isentropic efficiency of the condenser to determine the enthalpy of state 2.
 
@@ -131,7 +131,7 @@ We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s}
 
 $$h_{2s} = h_f+\frac{s_{2s}-s_f}{s_g-s_f}\cdot(h_g-h_f)$$
 
-$$ = 269.8327  \text{ }\frac{\text{kJ}}{\text{kg}}+ \frac{1.5987-1.2311 \text{ }\frac{\text{kJ}}{\text{kg•K}}}{1.6092-1.2311 \text{ }\frac{\text{kJ}}{\text{kg•K}}}*(391.9738-269.8327) \text{ }\frac{\text{kJ}}{\text{kg}} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$$
+$$ = 269.8327  \text{ }\frac{\text{kJ}}{\text{kg}}+ \frac{1.5987-1.2311 \text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}}{1.6092-1.2311 \text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}}*(391.9738-269.8327) \text{ }\frac{\text{kJ}}{\text{kg}} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
 Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
 
@@ -139,9 +139,11 @@ $$h_2 = h_1 + \frac{h_{2s}-h_1}{\eta_c} = 366.5200+\frac{388.5875-366.5200}{0.75
 
 Lastly, by linear interpolation (and table 4), we can find that $T_2=53.262\text{°C}$.
 
-*Calculations for T<sub>2</sub>:*
+*Calculations for T<sub>2</sub> (state 2: 13.02 bar):*
 
-h at 55°C: $\frac{(13.02-13)\text{ bar}}{(14-13) \text{ bar}}\cdot(h(14\text{ bar})-h(13\text{ bar}))+h(13\text{ bar})=0.02\cdot(395.80-398.30)+398.30=398.05 \text{ }\frac{\text{kJ}}{\text{kg}}$
+h at 13.02 bar, 55°C: $\frac{(13.02-13)\text{ bar}}{(14-13) \text{ bar}}\cdot(h(14\text{ bar})-h(13\text{ bar}))+h(13\text{ bar})$
+
+$$=0.02\cdot(395.80-398.30)+398.30=398.05 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
 $$\Rightarrow T_2=49.988\text{°C}+\frac{h_2-h(49.988\text{°C})}{h(55\text{°C})-h(49.988\text{°C})}\cdot(55-49.988)\text{°C}=53.262\text{°C}$$
 
@@ -227,9 +229,9 @@ The calculations for the above metrics are below:
 
 % change, maximum compressor outlet temperature: $\frac{53.262-61.078}{61.078} = -12.8\%$
 
-In particular, it should be noted that the compressor and expansion valve may have to be redesigned to be larger to allow for the increased mass flow and the increased compressor displacement for the new refrigerant. However, the structural material of the compressor and condenser should not need to be changed because given our fixed condenser saturation temperature of 50°C, the temperature at the compressor outlet/condenser inlet is actually lower.
+In particular, it should be noted that the compressor and expansion valve may have to be redesigned to be <b>larger in size</b> to allow for the increased mass flow and the increased compressor displacement for the new refrigerant. However, the structural material of the compressor and condenser should not need to be changed because given our fixed condenser saturation temperature of 50°C, the temperature at the compressor outlet/condenser inlet is actually lower.
 
-Overall, the change to R-1234yf is driven by its lower global warming potential (GWP) of 4, whereas R-134a has a much higher GWP of 1,430. Although R-1234yf is flammable and has slight drawbacks due to a lower COP and increased mass flow rate, these negatives are strongly outweighed by its climate-friendly nature, making it a significantly better alternative while also satisfying federal regulations.[^2]
+Overall, the change to R-1234yf is driven by its <b>lower global warming potential (GWP)</b> of 4, whereas R-134a has a much higher GWP of 1,430. Although R-1234yf is flammable and has slight drawbacks due to a lower COP and increased mass flow rate, these negatives are strongly outweighed by its climate-friendly nature, making it a significantly better alternative while also satisfying federal regulations.[^2]
 
 [^1]: American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2025). 2025 ASHRAE handbook: Fundamentals (SI ed.). ASHRAE.
 [^2]: U.S. Environmental Protection Agency. (2013). New climate-friendly motor vehicle air conditioning refrigerants (Publication No. 430-F-13-041). https://www.epa.gov/sites/default/files/2015-08/documents/new_climate-friendly_motor_vehicle_air_conditioning_refrigerants.pdf
