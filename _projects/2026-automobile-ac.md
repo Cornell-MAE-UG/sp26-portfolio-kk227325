@@ -41,7 +41,18 @@ In addition, we will abide by the following design requirements which apply to b
 
 The results from the R-134a baseline are known and listed below:
 
-**Table 2: R-134a Baseline Summary**
+**Table 4: R-134a Property Values**
+
+| State | Description | P (bar abs) | T (°C) | h (kJ/kg) |
+| :---: | :---: | :---: | :---: | :---: |
+| 1 | Saturated vapor, compressor inlet | 3.626 | 5 | 250.665 |
+| 2s | Isentropic compressor outlet | 13.189 | - | 277.33 |
+| 2 | Actual compressor outlet, condenser inlet | 13.189 | 61.078 | 286.22 |
+| 3 | Saturated liquid, condenser outlet | 13.189 | 50 | 121.465 |
+| 4 | Expansion-valve outlet, evaporator inlet | 3.626 | 5 | 121.465 |
+{: style="width: 100%; margin: 20px auto;"}
+
+**Table 3: R-134a Baseline Summary**
 
 | Quantity | Value |
 | :---: | :---: |
@@ -108,19 +119,37 @@ $$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{269.8500-206.5003}{366.5150-206.5003} = 
 
 Next, we will use the known isentropic efficiency of the condenser to determine the enthalpy of state 2.
 
-We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is $h_{2s} = 388.5875 \text{ }\frac{\text{kJ}}{\text{kg}}$ (actually, contrary to the initial T-s diagram, 2s actually lies under the vapor dome). Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
+We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is $h_{2s} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$ (actually, contrary to the initial T-s diagram, 2s actually lies under the vapor dome). The linear interpolation steps for h<sub>2s</sub> are summarized in the table and equation below:
+
+**Table 4: Linear Interpolation for h<sub>2s</sub>**
+| P (bar) | T (°C) | h<sub>f</sub> | h<sub>g</sub> | s<sub>f</sub> | s<sub>g</sub> |
+| 13.00 | 49.92 | 269.7354 | 391.9461 | 1.2309 | 1.6092 |
+| 13.02 | 49.988 | 269.8327 | 391.9738 | 1.2311 | 1.6092 |
+| 13.20 | 50.56 | 270.7084 | 392.2233 | 1.2338 | 1.6093 |
+
+$h_{2s} = h_f+\frac{s_{2s}-s_f}{s_g-s_f}\cdot(h_g-h_f) = 269.8327 + \frac{1.5987-1.2311}{1.6092-1.2311}*(391.9738-269.8327) = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$
+
+Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
 
 $$h_2 = h_1 + \frac{h_{2s}-h_1}{\eta_c} = 366.5200+\frac{388.5875-366.5200}{0.75} = 395.9433 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
+Lastly, by linear interpolation (and table 4), we can find that $T_2=53.262\text{°C}$.
+
+*Calculations for T<sub>2</sub>:*
+
+h at 55°C: $\frac{13.02-13\text{ bar}}{14-13 \text{ bar}}\cdot(h(14\text{ bar, }55\text{°C})-h(13\text{ bar, }55\text{°C})+h(13\text{ bar, }55\text{°C})=0.02\cdot(395.80-398.30)+398.30=398.05 \text{ }\frac{\text{kJ}}{\text{kg}}$
+
+$\Rightarrow T_2=49.988+\frac{h_2-h(49.988\text{°C})}{h(55\text{°C})-h(49.988\text{ °C})}\cdot(55-49.988\text{°C})=53.262\text{°C}$
+
 We can summarize the results from above in the following table.
 
-**Table 3: Property Values**
+**Table 4: R-1234yf Property Values**
 
 | State | Description | P (bar abs) | T (°C) | h (kJ/kg) |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.5200 |
 | 2s | Isentropic compressor outlet | 13.02 | 50 | 388.5875 |
-| 2 | Actual compressor outlet, condenser inlet | 13.02 | - | 395.9433 |
+| 2 | Actual compressor outlet, condenser inlet | 13.02 | 53.262 | 395.9433 |
 | 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.8500 |
 | 4 | Expansion-valve outlet, evaporator inlet | 3.73 | 5 | 269.8500 |
 {: style="width: 100%; margin: 20px auto;"}
@@ -153,20 +182,50 @@ Compressor pressure ratio: $\frac{P_3}{P_1}=\frac{13.02\text{ bars}}{3.73\text{ 
 
 These results are summarized in the table below:
 
-**Table 4: R-134a and R-1234yf System Performance Summary**
+**Table 5: R-134a and R-1234yf System Performance Summary**
 
 | Quantity | R-134a | R-1234yf |
 | :---: | :---: | :---: |
-| Evaporator pressure (absolute, bars) | 3.626 | 3.73
-| Condenser pressure (absolute, bars) | 13.189 | 13.02
+| Evaporator pressure (absolute, bars) | 3.626 | 3.73 |
+| Condenser pressure (absolute, bars) | 13.189 | 13.02 |
+| Evaporator pressure (absolute, bars) | 61.078 | 53.262 |
 | Refrigeration effect per unit mass (kJ/kg) | 129.20 | 96.6700 |
 | Refrigerant mass flow rate (kg/s) | 0.05031 | 0.06724
 | Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.9433 |
 | Compressor power (kW) | 1.79 | 1.978 |
 | Cooling coefficient of performance | 3.63 | 3.285 |
 | Condenser heat rejection (kW) | 8.29 | 8.478 |
-| Compressor inlet volume flow (m<sup>3</sup>/h) | 10.19 | 11.67
-| Compressor pressure ratio | 3.64 | 3.49
+| Compressor inlet volume flow (m<sup>3</sup>/h) | 10.19 | 11.67 |
+| Compressor pressure ratio | 3.64 | 3.49 |
 {: style="width: 100%; margin: 20px auto;"}
 
+**Part D: Evaluate the conversion**
+
+This section summarizes the notable changes in the refrigeration system performance using the R-1234yf compared to the old R-134a.
+
+To achieve the same cooling of 6.50 kW at the same operating temperatures of 5°C and 50°C, the required refrigerant mass flow rate increases by <b>33.65%</b> and the compressor inlet volumetric flow rate increases by <b>14.52%</b>. Since $\dot{V}_1=\eta_v V_d N$, if the compressor speed and volumetric efficiency remain unchanged, the necessary compressor displacement will also increase by <b>14.52%</b>, the same as the inlet volumetric flow rate. In addition, the required compressor power increases by <b>10.5%</b>, the cooling COP decreases by <b>11.0%</b>, and the condenser heat-rejection requirement increases by <b>2.27%</b>. Lastly, the evaporator pressure increases by <b>2.87%</b>, the condenser pressure decreases by <b>1.28%</b>, and the maximum compressor outlet temperature T<sub>2</sub> decreases by <b>12.8%</b>.
+
+The calculations for the above metrics are below:
+
+% change, refrigerant mass flow: $\frac{0.06724-0.05031}{0.05031} = 33.65\text{%}$
+
+% change, compressor inlet volumetric flow: $\frac{11.67-10.19}{10.19} = 14.52\text{%}$
+
+% change, compressor power: $\frac{1.98-1.79}{1.79} = 10.5\text{%}$
+
+% change, cooling coefficient of performance: $\frac{3.285-3.63}{3.63} = -11.0\text{%}$
+
+% change, condenser heat-rejection: $\frac{8.478-8.29}{8.29} = 2.27\text{%}$
+
+% change, evaporator pressure: $\frac{3.73-3.626}{3.626} = 2.87\text{%}$
+
+% change, condenser pressure: $\frac{13.02-13.189}{13.189} = -1.28\text{%}$
+
+% change, maximum compressor outlet temperature: $\frac{53.262-61.078}{61.078} = -12.8\text{%}$
+
+In particular, it should be noted that the compressor and expansion valve may have to be redesigned to be larger to allow for the increased mass flow and the increased compressor displacement for the new refrigerant. However, the structural material of the compressor and condenser should not need to be changed because given our fixed condenser saturation temperature of 50°C, the temperature at the compressor outlet/condenser inlet is actually lower.
+
+Overall, the change to R-1234yf is driven by its lower global warming potential (GWP) of 4, whereas R-134a has a much higher GWP of 1,430. Although R-1234yf is flammable and has slight drawbacks due to a lower COP and increased mass flow rate, these negatives are strongly outweighed by its climate-friendly nature, making it a significantly better alternative while also satisfying federal regulations.[^2] 
+
 [^1]: American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2025). 2025 ASHRAE handbook: Fundamentals (SI ed.). ASHRAE.
+[^2]: U.S. Environmental Protection Agency. (2013). New climate-friendly motor vehicle air conditioning refrigerants (Publication No. 430-F-13-041). https://www.epa.gov/sites/default/files/2015-08/documents/new_climate-friendly_motor_vehicle_air_conditioning_refrigerants.pdf
