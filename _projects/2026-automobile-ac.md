@@ -141,7 +141,7 @@ Lastly, by linear interpolation (and table 4), we can find that $T_2=53.262\text
 
 *Calculations for T<sub>2</sub> (state 2: 13.02 bar):*
 
-h at 13.02 bar, 55°C: $\frac{(13.02-13)\text{ bar}}{(14-13) \text{ bar}}\cdot(h(14\text{ bar})-h(13\text{ bar}))+h(13\text{ bar})$
+$h(13.02\text{ bar, }55\text{°C}) = \frac{(13.02-13)\text{ bar}}{(14-13) \text{ bar}}\cdot(h(14\text{ bar})-h(13\text{ bar}))+h(13\text{ bar})$
 
 $$=0.02\cdot(395.80-398.30)+398.30=398.05 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
