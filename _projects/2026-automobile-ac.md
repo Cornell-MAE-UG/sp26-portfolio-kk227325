@@ -113,21 +113,24 @@ To determine the properties of the refrigerant at all four states, we will first
   </ul>
 </ul>
 
-Since our expansion valve is isenthalpic, we know that $h_4 = h_3 = 269.8500$. We know that state 4 is at the same pressure as state 1, 3.73 bars, so we can determine the quality of the refrigerant at state 4:
+Since our expansion valve is isenthalpic, we know that $h_4 = h_3 = 269.8500 \text{ }\frac{\text{kJ}}{\text{kg}$. We know that state 4 is at the same pressure as state 1, 3.73 bars, so we can determine the quality of the refrigerant at state 4:
 
-$$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{269.8500-206.5003}{366.5150-206.5003} = 0.39590$$
+$$x_4 = \frac{h_4-h_f}{h_g-h_f} = \frac{(269.8500-206.5003) \text{ }\frac{\text{kJ}}{\text{kg}}{(366.5150-206.5003) \text{ }\frac{\text{kJ}}{\text{kg}} = 0.39590$$
 
 Next, we will use the known isentropic efficiency of the condenser to determine the enthalpy of state 2.
 
 We know that state 2 is at the same pressure as state 3, 13.02 bars, and $s_{2s} = s_1 = 1.5987\text{ }\frac{\text{kJ}}{\text{kg}\cdot\text{K}}$, so we can find that the isentropic compressor discharge enthalpy is $h_{2s} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$ (actually, contrary to the initial T-s diagram, 2s actually lies under the vapor dome). The linear interpolation steps for h<sub>2s</sub> are summarized in the table and equation below:
 
 **Table 4: Linear Interpolation for h<sub>2s</sub>**
-| P (bar) | T (°C) | h<sub>f</sub> | h<sub>g</sub> | s<sub>f</sub> | s<sub>g</sub> |
+| P (bar) | T (°C) | h<sub>f</sub> (kJ/kg) | h<sub>g</sub> (kJ/kg) | s<sub>f</sub> (kJ/(kg•K)) | s<sub>g</sub> (kJ/(kg•K)) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 | 13.00 | 49.92 | 269.7354 | 391.9461 | 1.2309 | 1.6092 |
 | 13.02 | 49.988 | 269.8327 | 391.9738 | 1.2311 | 1.6092 |
 | 13.20 | 50.56 | 270.7084 | 392.2233 | 1.2338 | 1.6093 |
 
-$$h_{2s} = h_f+\frac{s_{2s}-s_f}{s_g-s_f}\cdot(h_g-h_f) = 269.8327 + \frac{1.5987-1.2311}{1.6092-1.2311}*(391.9738-269.8327) = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$$
+$$h_{2s} = h_f+\frac{s_{2s}-s_f}{s_g-s_f}\cdot(h_g-h_f)$$
+
+$$ = 269.8327  \text{ }\frac{\text{kJ}}{\text{kg}+ \frac{1.5987-1.2311 \text{ }\frac{\text{kJ}}{\text{kg•K}}{1.6092-1.2311 \text{ }\frac{\text{kJ}}{\text{kg•K}}*(391.9738-269.8327) \text{ }\frac{\text{kJ}}{\text{kg} = 388.5829 \text{ }\frac{\text{kJ}}{\text{kg}}$$
 
 Since we know that the isentropic efficiency of the condenser is 75%, we can find h<sub>2</sub>:
 
@@ -137,9 +140,9 @@ Lastly, by linear interpolation (and table 4), we can find that $T_2=53.262\text
 
 *Calculations for T<sub>2</sub>:*
 
-h at 55°C: $$\frac{13.02-13\text{ bar}}{14-13 \text{ bar}}\cdot(h(14\text{ bar, }55\text{°C})-h(13\text{ bar, }55\text{°C})+h(13\text{ bar, }55\text{°C})=0.02\cdot(395.80-398.30)+398.30=398.05 \text{ }\frac{\text{kJ}}{\text{kg}}$$
+h at 55°C: $\frac{(13.02-13)\text{ bar}}{(14-13) \text{ bar}}\cdot(h(14\text{ bar})-h(13\text{ bar}))+h(13\text{ bar})=0.02\cdot(395.80-398.30)+398.30=398.05 \text{ }\frac{\text{kJ}}{\text{kg}}$
 
-$$\Rightarrow T_2=49.988+\frac{h_2-h(49.988\text{°C})}{h(55\text{°C})-h(49.988\text{ °C})}\cdot(55-49.988\text{°C})=53.262\text{°C}$$
+$$\Rightarrow T_2=49.988\text{°C}+\frac{h_2-h(49.988\text{°C})}{h(55\text{°C})-h(49.988\text{°C})}\cdot(55-49.988)\text{°C}=53.262\text{°C}$$
 
 We can summarize the results from above in the following table.
 
@@ -197,7 +200,7 @@ These results are summarized in the table below:
 | Condenser heat rejection (kW) | 8.29 | 8.478 |
 | Compressor inlet volume flow (m<sup>3</sup>/h) | 10.19 | 11.67 |
 | Compressor pressure ratio | 3.64 | 3.49 |
-{: style="width: 100%; margin: 20px auto;"}
+{: style="width: 80%; margin: 20px auto;"}
 
 **Part D: Evaluate the conversion**
 
