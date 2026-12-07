@@ -225,7 +225,8 @@ The calculations for the above metrics are below:
 
 In particular, it should be noted that the compressor and expansion valve may have to be redesigned to be larger to allow for the increased mass flow and the increased compressor displacement for the new refrigerant. However, the structural material of the compressor and condenser should not need to be changed because given our fixed condenser saturation temperature of 50°C, the temperature at the compressor outlet/condenser inlet is actually lower.
 
-Overall, the change to R-1234yf is driven by its lower global warming potential (GWP) of 4, whereas R-134a has a much higher GWP of 1,430. Although R-1234yf is flammable and has slight drawbacks due to a lower COP and increased mass flow rate, these negatives are strongly outweighed by its climate-friendly nature, making it a significantly better alternative while also satisfying federal regulations.[^2] 
+Overall, the change to R-1234yf is driven by its lower global warming potential (GWP) of 4, whereas R-134a has a much higher GWP of 1,430. Although R-1234yf is flammable and has slight drawbacks due to a lower COP and increased mass flow rate, these negatives are strongly outweighed by its climate-friendly nature, making it a significantly better alternative while also satisfying federal regulations.[^2]
+
 
 [^1]: American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2025). 2025 ASHRAE handbook: Fundamentals (SI ed.). ASHRAE.
 [^2]: U.S. Environmental Protection Agency. (2013). New climate-friendly motor vehicle air conditioning refrigerants (Publication No. 430-F-13-041). https://www.epa.gov/sites/default/files/2015-08/documents/new_climate-friendly_motor_vehicle_air_conditioning_refrigerants.pdf
