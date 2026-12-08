@@ -2,12 +2,12 @@
 layout: project
 title: FA26 Racquetball Launcher and Water Gun Nozzle Mount
 description: AutoBoat Documentation for FA26
-technologies: [SOLIDWORKS, BambuStudio]
+technologies: [SOLIDWORKS, BambuStudio, 3DEXPERIENCE, Fusion360, C++, Arduino IDE]
 thumbnail: /assets/images/2026-racquetball-launcher/racquetball-watergun.png
 mathjax: true
 ---
 
-Here is my final report for Fall 2026.
+Here is my final report for Fall 2026 for my work as part of the Cornell AutoBoat Project Team.
 
 <iframe src="{{ '/assets/pdf/kk2273_AutoBoat_Fall_2026_FinalReport.pdf' | relative_url }}" width="100%" height="800px">
     This browser does not support PDFs. Please download the PDF to view it: 
