@@ -39,19 +39,19 @@ $$[{}^\mathcal{I}\omega^\mathcal{B}]_\mathcal{S} = \dot{\theta}(\cos(\phi)\hat{e
 \dot\theta\cos(\phi)+\dot\psi
 \end{bmatrix}_\mathcal{S}$$
 
-$${}^I\mathcal{C}^C=
+$${}^IC^C=
 \begin{bmatrix}
 \cos(\theta) & -\sin(\theta) & 0 \\
 \sin(\theta) & \cos(\theta) & 0 \\
 0 & 0 & 1
 \end{bmatrix}$$
-$${}^C\mathcal{C}^S=
+$${}^CC^S=
 \begin{bmatrix}
 \cos(\phi) & 0 & \sin(\phi) \\
 0 & 1 & 0 \\
 -\sin(\phi) & 0 & \cos(\phi)
 \end{bmatrix}$$
-$${}^I\mathcal{C}^S={}^I\mathcal{C}^C\,{}^C\mathcal{C}^S=
+$${}^IC^S={}^IC^C\,{}^CC^S=
 \begin{bmatrix}
 \cos(\theta)\cos(\phi) & -\sin(\theta) & \cos(\theta)\sin(\phi) \\
 \sin(\theta)\cos(\phi) & \cos(\theta) & \sin(\theta)\sin(\phi) \\
@@ -254,7 +254,7 @@ $$-\frac{mR^2}{4}\dot\theta^2\sin(\phi)\cos(\phi)+\frac{mR^2}{4}\ddot\phi+\frac{
 
 $$\Rightarrow\boxed{\ddot\phi=\frac{R^2\dot\theta^2\sin(\phi)\cos(\phi)-2R^2\dot\theta\dot\phi\sin(\phi)+4l^2\dot\theta^2\sin(\phi)\cos(\phi)+4gl\sin(\phi)}{R^2+4l^2}}$$
 
-Lastly, dotting $(\star1)$ with $\hat{e}_\rho$, we get
+Lastly, taking the dot product of  $(\star1)$ with $\hat{e}_\rho$, we get
 
 $$\frac{mR^2}{4}\dot\theta\dot\phi\sin(\phi)-\frac{mR^2}{4}\dot\phi\dot\theta\sin(\phi)+\frac{mR^2}{2}\ddot{\psi}+ml^2\dot\theta\dot\phi\sin(\phi)-ml^2\dot\phi\dot\theta\sin(\phi)=0$$
 
@@ -310,7 +310,7 @@ Integrating and plotting the three coordinates as a function of time gives Figur
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_1c.png" alt="coordinate graph 1" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_1c.png" alt="coordinate graph 1" width="600" />
     <figcaption align="center"><b>Figure 4: Coordinates over time</b></figcaption>
   </p>
 </figure>
@@ -337,7 +337,7 @@ Lastly, taking the dot product of $(\star2)$ with $\hat{e}_3$, we get
 
 $$\boxed{F_z=-ml\dot\phi^2\cos(\phi)}$$
 
-Note that we use the direction cosine matrix we derived at the very beginning for ${}^I\mathcal{C}^S$ to evaluate the dot product of inertial frame vectors and $\hat{e}_\rho$.
+Note that we use the direction cosine matrix we derived at the very beginning for ${}^IC^S$ to evaluate the dot product of inertial frame vectors and $\hat{e}_\rho$.
 
 Substituting in the solution to the ODE, we can evaluate the force magnitudes over time.
 
@@ -353,7 +353,7 @@ Substituting in the solution to the ODE, we can evaluate the force magnitudes ov
 Finally, we are at the fun part! I created an animation of the spherical gyropendulum motion using plot3.
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
-  <video width="50%" controls>
+  <video width="70%" controls>
     <source src="{{ '/assets/images/2026-spherical-gyropendulum/m_anim_1.mp4' | relative_url }}" type="video/mp4">
     Your browser does not support the video tag. Please download the video: 
       <a href="{{ '/assets/images/2026-spherical-gyropendulum/m_anim_1.mp4' | relative_url }}">Download Video</a>
@@ -363,7 +363,7 @@ Finally, we are at the fun part! I created an animation of the spherical gyropen
 Additionally, using the calculated reaction force magnitudes, I created a Simulink animation that displays the magnitudes of the x, y, and z components of the reaction force throughout the pendulum motion.
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
-  <video width="50%" controls>
+  <video width="70%" controls>
     <source src="{{ '/assets/images/2026-spherical-gyropendulum/s_anim_1.mp4' | relative_url }}" type="video/mp4">
     Your browser does not support the video tag. Please download the video: 
       <a href="{{ '/assets/images/2026-spherical-gyropendulum/s_anim_1.mp4' | relative_url }}">Download Video</a>
@@ -389,20 +389,20 @@ Figures 6 and 7 below show the new graphs for the coordinates and reaction force
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_2c.png" alt="coordinate graph 1" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_2c.png" alt="coordinate graph 2" width="600" />
     <figcaption align="center"><b>Figure 6: Coordinates over time 2</b></figcaption>
   </p>
 </figure>
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_2f.png" alt="force graph 1" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_2f.png" alt="force graph 2" width="400" />
     <figcaption align="center"><b>Figure 7: Reaction Forces over time 2</b></figcaption>
   </p>
 </figure>
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
-  <video width="50%" controls>
+  <video width="70%" controls>
     <source src="{{ '/assets/images/2026-spherical-gyropendulum/m_anim_2.mp4' | relative_url }}" type="video/mp4">
     Your browser does not support the video tag. Please download the video: 
       <a href="{{ '/assets/images/2026-spherical-gyropendulum/m_anim_2.mp4' | relative_url }}">Download Video</a>
@@ -410,7 +410,7 @@ Figures 6 and 7 below show the new graphs for the coordinates and reaction force
 </div>
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
-  <video width="50%" controls>
+  <video width="70%" controls>
     <source src="{{ '/assets/images/2026-spherical-gyropendulum/s_anim_2.mp4' | relative_url }}" type="video/mp4">
     Your browser does not support the video tag. Please download the video: 
       <a href="{{ '/assets/images/2026-spherical-gyropendulum/s_anim_2.mp4' | relative_url }}">Download Video</a>
