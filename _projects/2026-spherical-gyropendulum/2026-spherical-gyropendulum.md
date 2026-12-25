@@ -316,23 +316,23 @@ From our free body diagram (Figure 3), we can write our net force as
 
 $$\mathbf{F} = -mg\hat{e}_3+F_X\hat{e}_1+F_y\hat{e}_2+F_z\hat{e}_3 = m{}^I\mathbf{a}_{G/O}$$
 
-$$-mg\hat{e}_3+F_X\hat{e}_1+F_y\hat{e}_2+F_z\hat{e}_3 = m\big[(l\ddot\theta\sin(\phi) + 2l\dot\theta\dot\phi\cos(\phi))\hat{e}_\theta+l\ddot\phi\hat{e}_\phi-l\dot{\theta}^2\sin(\phi)\hat{e}_r-l\dot{\phi}^2\hat{e}_\rho\big]\,\,\,\,\,(\star2)$$
+$$-mg\hat{e}_3+F_x\hat{e}_1+F_y\hat{e}_2+F_z\hat{e}_3 = m\big[(l\ddot\theta\sin(\phi) + 2l\dot\theta\dot\phi\cos(\phi))\hat{e}_\theta+l\ddot\phi\hat{e}_\phi-l\dot{\theta}^2\sin(\phi)\hat{e}_r-l\dot{\phi}^2\hat{e}_\rho\big]\,\,\,\,\,(\star2)$$
 
 If we dot $(\star2)$ with $\hat{e}_1$, we get
 
-$$\boxed{F_x=-ml\dot\theta^2\cos(\theta)-ml\dot\theta\dot\phi\cos(\theta)\sin(\theta)-ml\dot\phi^2\cos(\theta)\sin(\phi)}$$
+$$\boxed{F_x=m[(l\ddot\theta\sin(\phi) + 2l\dot\theta\dot\phi\cos(\phi))(-\sin(\theta))+l\ddot\phi\cos(\theta)\cos(\phi)-l\dot\theta^2\sin(\phi)\cos(\theta)-l\dot\phi^2\cos(\theta)\sin(\phi)]}$$
 
 Dotting $(\star2)$ with $\hat{e}_2$, we get
 
-$$\boxed{F_y=-ml\dot\theta^2\sin(\theta)+ml\dot\theta\dot\phi\cos^2(\theta)-ml\dot\phi^2\sin(\theta)\sin(\phi)}$$
+$$\boxed{F_y=m[(l\ddot\theta\sin(\phi) + 2l\dot\theta\dot\phi\cos(\phi))\cos(\theta)+l\ddot\phi\sin(\theta)\cos(\phi)-l\dot\theta^2\sin(\phi)\sin(\theta)-l\dot\phi^2\sin(\theta)\sin(\phi)]}$$
 
 Lastly, taking the dot product of $(\star2)$ with $\hat{e}_3$, we get
 
-$$\boxed{F_z=-ml\dot\phi^2\cos(\phi)}$$
+$$\boxed{F_z=mg-ml\ddot\phi\sin(\phi)-ml\dot\phi^2\cos(\phi)}$$
 
 Note that we use the direction cosine matrix we derived at the very beginning for ${}^IC^S$ to evaluate the dot product of inertial frame vectors and $\hat{e}_\rho$.
 
-Substituting in the solution to the ODE, we can evaluate the force magnitudes over time.
+Substituting the solutions for $\ddot\theta$, $\ddot\phi$, and $\ddot\psi$ into these three expressions, we can evaluate the force magnitudes over time.
 
 <figure>
   <p align="center">
@@ -372,11 +372,11 @@ The above videos showed quite a bit of oscillation in the pendulum. Table 2 show
 | Quantity | Value |
 | :---: | :---: |
 | $\theta_0$ (rad) | 0 |
-| $\dot\theta_0$ (rad/s) | ? |
-| $\phi_0$ (rad) | ? |
-| $\dot\phi_0$ (rad/s) | ? |
+| $\dot\theta_0$ (rad/s) | 1.5 |
+| $\phi_0$ (rad) | 0.2 |
+| $\dot\phi_0$ (rad/s) | 0 |
 | $\psi_0$ (rad) | 0 |
-| $\dot\psi_0$ (rad/s) | ? |
+| $\dot\psi_0$ (rad/s) | 200 |
 
 Figures 6 and 7 below show the new graphs for the coordinates and reaction force component magnitudes over time, and the two videos below that show the plot3 and Simulink animations of the pendulum.
 
