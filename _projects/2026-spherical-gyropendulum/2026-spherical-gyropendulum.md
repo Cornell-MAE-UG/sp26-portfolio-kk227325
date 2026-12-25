@@ -76,9 +76,9 @@ $${}^\mathcal{I}\mathbf{a}_{G/O} = {}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t} 
 
 $$ = {}^\mathcal{S}\frac{\mathrm{d}}{\mathrm{d}t} \big(l\dot{\theta}\sin(\phi)\hat{e}_\theta + l\dot{\phi}\hat{e}_\phi\big) + {}^\mathcal{I}\omega^\mathcal{S}\times (l\dot{\theta}\sin(\phi)\hat{e}_\theta + l\dot{\phi}\hat{e}_\phi)$$
 
-$$ = (\dot{\theta}\hat{e}_3 + \dot{\phi}\hat{e}_\theta)\times (l\dot{\theta}\sin(\phi)\hat{e}_\theta + l\dot{\phi}\hat{e}_\phi)$$
+$$ = (l\ddot\theta\sin(\phi) + l\dot\theta\cos(\phi)\dot\phi)\hat{e}_\theta+l\ddot\phi\hat{e}_\phi + (\dot{\theta}\hat{e}_3 + \dot{\phi}\hat{e}_\theta)\times (l\dot{\theta}\sin(\phi)\hat{e}_\theta + l\dot{\phi}\hat{e}_\phi)$$
 
-$$ = -l\dot{\theta}^2\hat{e}_r + l\dot{\theta}\dot{\phi}\cos(\theta)\hat{e}_\theta -l\dot{\phi}^2\hat{e}_\rho$$
+$$ = (l\ddot\theta\sin(\phi) + 2l\dot\theta\dot\phi\cos(\phi))\hat{e}_\theta+l\ddot\phi\hat{e}_\phi-l\dot{\theta}^2\sin(\phi)\hat{e}_r-l\dot{\phi}^2\hat{e}_\rho$$
 
 ***
 
@@ -196,7 +196,7 @@ $$=-ml^2\dot{\theta}\sin(\phi)\hat{e}_\phi+ml^2\dot{\phi}\hat{e}_\theta$$
 
 Putting these results together, we get
 
-$${}^\mathcal{I}\mathbf{h}_{O} = {}^\mathcal{I}\mathbf{h}_{G/O} + {}^\mathcal{I}\mathbf{h}_{G}$$
+$${}^\mathcal{I}\mathbf{h}_{O} = {}^\mathcal{I}\mathbf{h}_{G} + {}^\mathcal{I}\mathbf{h}_{G/O}$$
 $$=\frac{mR^2}{4} \big[-\dot\theta\sin(\phi)\hat{e}_\phi + \dot\phi\hat{e}_\theta + 2(\dot\theta\cos(\phi) + \dot\psi)\hat{e}_\rho\big] - ml^2\dot{\theta}\sin(\phi)\hat{e}_\phi + ml^2\dot{\phi}\hat{e}_\theta$$
 
 Differentiating, we find
@@ -204,10 +204,9 @@ Differentiating, we find
 $${}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t}{}^\mathcal{I}\mathbf{h}_{O} = {}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t} \bigg(\frac{mR^2}{4}\big[-\dot\theta\sin(\phi)\hat{e}_\phi + \dot\phi\hat{e}_\theta + 2(\dot\theta\cos(\phi) + \dot\psi)\hat{e}_\rho\big] - ml^2\dot{\theta}\sin(\phi)\hat{e}_\phi + ml^2\dot{\phi}\hat{e}_\theta\bigg)$$
 
 $$=-\frac{mR^2}{4}\ddot\theta\sin(\phi)\hat{e}_\phi-\frac{mR^2}{4}\dot\theta\cos(\phi)\dot\phi\hat{e}_\phi-\frac{mR^2}{4}\dot\theta\sin(\phi)(\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho)$$
-$$+\frac{mR^2}{4}\ddot\phi\hat{e}_\theta-\frac{mR^2}{4}\dot\phi\dot\theta\hat{e}_r+\frac{mR^2}{2}\ddot{\psi}
-\hat{e}_\rho+\frac{mR^2}{2}\dot{\psi}
+$$+\frac{mR^2}{4}\ddot\phi\hat{e}_\theta-\frac{mR^2}{4}\dot\phi\dot\theta\hat{e}_r+\frac{mR^2}{2}(\ddot\theta\cos(\phi)-\dot\theta\sin(\phi)\dot\phi+\ddot{\psi})\hat{e}_\rho+\frac{mR^2}{2}(\dot\theta\cos(\phi)+\dot{\psi})
 (\dot\theta\sin(\phi)\hat{e}_\theta+\dot\phi\hat{e}_\phi)$$
-$$-ml^2\ddot\theta\sin(\phi)\hat{e}_\phi-ml^2\dot\theta\sin(\phi)(\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho)+ml^2\ddot\phi\hat{e}_\theta-ml^2\dot\phi\dot\theta\hat{e}_r$$
+$$-ml^2\ddot\theta\sin(\phi)\hat{e}_\phi-ml^2\dot\theta\cos(\phi)\dot\phi\hat{e}_\phi-ml^2\dot\theta\sin(\phi)(\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho)+ml^2\ddot\phi\hat{e}_\theta-ml^2\dot\phi\dot\theta\hat{e}_r$$
 
 where we used the transport equation as follows:
 
@@ -237,54 +236,48 @@ Applying Euler's 2nd law, we have
 $${}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t}{}^\mathcal{I}\mathbf{h}_{O} = \mathbf{M}_O$$
 
 $$-\frac{mR^2}{4}\ddot\theta\sin(\phi)\hat{e}_\phi-\frac{mR^2}{4}\dot\theta\cos(\phi)\dot\phi\hat{e}_\phi-\frac{mR^2}{4}\dot\theta\sin(\phi)(\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho)+\frac{mR^2}{4}\ddot\phi\hat{e}_\theta$$
-$$-\frac{mR^2}{4}\dot\phi\dot\theta\hat{e}_r+\frac{mR^2}{2}\ddot{\psi}
-\hat{e}_\rho+\frac{mR^2}{2}\dot{\psi}
+$$-\frac{mR^2}{4}\dot\phi\dot\theta\hat{e}_r+\frac{mR^2}{2}(\ddot\theta\cos(\phi)-\dot\theta\sin(\phi)\dot\phi+\ddot{\psi})\hat{e}_\rho+\frac{mR^2}{2}(\dot\theta\cos(\phi)+\dot{\psi})
 (\dot\theta\sin(\phi)\hat{e}_\theta+\dot\phi\hat{e}_\phi)-ml^2\ddot\theta\sin(\phi)\hat{e}_\phi$$
-$$-ml^2\dot\theta\sin(\phi)(\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho)+ml^2\ddot\phi\hat{e}_\theta-ml^2\dot\phi\dot\theta\hat{e}_r = lmg\sin(\phi)\hat{e}_\theta\,\,\,\,\,(\star1)$$
+$$-ml^2\dot\theta\cos(\phi)\dot\phi\hat{e}_\phi-ml^2\dot\theta\sin(\phi)(\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho)+ml^2\ddot\phi\hat{e}_\theta-ml^2\dot\phi\dot\theta\hat{e}_r = lmg\sin(\phi)\hat{e}_\theta\,\,\,\,\,(\star1)$$
 
 If we dot this equation $(\star1)$ with $\hat{e}_\phi$, we find
 
-$$-\frac{mR^2}{4}\ddot\theta\sin(\phi)-\frac{mR^2}{4}\dot\theta\cos(\phi)\dot\phi-\frac{mR^2}{4}\dot\phi\dot\theta\cos(\phi)+\frac{mR^2}{2}\dot\psi\dot\phi-ml^2\ddot\theta\sin(\phi)-ml^2\dot\phi\dot\theta\cos(\phi)=0$$
+$$-\frac{mR^2}{4}\ddot\theta\sin(\phi)-\frac{mR^2}{4}\dot\theta\cos(\phi)\dot\phi-\frac{mR^2}{4}\dot\phi\dot\theta\cos(\phi)+\frac{mR^2}{2}(\dot\theta\cos(\phi)+\dot{\psi})\dot\phi-ml^2\ddot\theta\sin(\phi)-ml^2\dot\phi\dot\theta\cos(\phi)-ml^2\dot\phi\dot\theta\cos(\phi)=0$$
 
-$$\Rightarrow\boxed{\ddot\theta=-\frac{2R^2\dot\theta\dot\phi\cos(\phi)-2R^2\dot\phi\dot\psi+4l^2\dot\theta\dot\phi\cos(\phi)}{R^2\sin(\phi)+4l^2\sin(\phi)}}$$
+$$\Rightarrow\boxed{\ddot\theta=\frac{2R^2\dot\phi\dot\psi-8l^2\dot\theta\dot\phi\cos(\phi)}{R^2\sin(\phi)+4l^2\sin(\phi)}}$$
 
 Dotting $(\star1)$ with $\hat{e}_\theta$ gives
 
-$$-\frac{mR^2}{4}\dot\theta^2\sin(\phi)\cos(\phi)+\frac{mR^2}{4}\ddot\phi+\frac{mR^2}{2}\dot\theta\dot\phi\sin(\phi)-ml^2\dot\theta^2\sin(\phi)\cos(\phi)+ml^2\ddot\phi=lmg\sin(\phi)$$
+$$-\frac{mR^2}{4}\dot\theta^2\sin(\phi)\cos(\phi)+\frac{mR^2}{4}\ddot\phi+\frac{mR^2}{2}(\dot\theta\cos(\phi)+\dot{\psi})\dot\theta\sin(\phi)-ml^2\dot\theta^2\sin(\phi)\cos(\phi)+ml^2\ddot\phi=lmg\sin(\phi)$$
 
-$$\Rightarrow\boxed{\ddot\phi=\frac{R^2\dot\theta^2\sin(\phi)\cos(\phi)-2R^2\dot\theta\dot\phi\sin(\phi)+4l^2\dot\theta^2\sin(\phi)\cos(\phi)+4gl\sin(\phi)}{R^2+4l^2}}$$
+$$\Rightarrow\ddot\phi=\frac{R^2\dot\theta^2\sin(\phi)\cos(\phi)-2R^2(\dot\theta\cos(\phi)+\dot{\psi})\dot\theta\sin(\phi)+4l^2\dot\theta^2\sin(\phi)\cos(\phi)+4gl\sin(\phi)}{R^2+4l^2}$$
+
+$$\Rightarrow\boxed{\ddot\phi=\frac{2l^2\dot\theta^2\sin(2\phi)-R^2\dot\theta^2\sin(\phi)\cos(\phi)+4gl\sin(\phi)-2R^2\sin(\phi)\dot{\psi}\dot\theta}{R^2+4l^2}}$$
 
 Lastly, taking the dot product of  $(\star1)$ with $\hat{e}_\rho$, we get
 
-$$\frac{mR^2}{4}\dot\theta\dot\phi\sin(\phi)-\frac{mR^2}{4}\dot\phi\dot\theta\sin(\phi)+\frac{mR^2}{2}\ddot{\psi}+ml^2\dot\theta\dot\phi\sin(\phi)-ml^2\dot\phi\dot\theta\sin(\phi)=0$$
+$$\frac{mR^2}{4}\dot\theta\dot\phi\sin(\phi)-\frac{mR^2}{4}\dot\theta\dot\phi\sin(\phi)+\frac{mR^2}{2}(\ddot\theta\cos(\phi)-\dot\theta\dot\phi\sin(\phi)+\ddot{\psi})+ml^2\dot\theta\dot\phi\sin(\phi)-ml^2\dot\theta\dot\phi\sin(\phi)=0$$
 
-$$\Rightarrow\boxed{\ddot\psi=0}$$
+$$\Rightarrow\boxed{\ddot\psi=\dot\theta\dot\phi\sin(\phi)-\frac{2R^2\dot\phi\dot\psi-8l^2\dot\theta\dot\phi\cos(\phi)}{R^2\sin(\phi)+4l^2\sin(\phi)}\cos(\phi)}$$
 
 ***
 
 To check our work, we can solve for these equations of motion using the syms symbolic toolbox in MATLAB. Note that since MATLAB does not know to use the transport equation when differentiating vectors across reference frame, all of the vector differentiation steps were done in the I-frame, which required multiplying vectors by their appropriate direction cosine rotation matrices to switch back and forth between frames (which would be quite messy to perform by hand, but MATLAB takes care of this for us!).
 
 MATLAB gives us the output:
-
+```text
 thddv_sol =
  
-(diff(phi(t), t)*(2*R^2*diff(psi(t), t) + 2*R^2*diff(th(t), t) - R^2*cos(phi(t))*diff(th(t), t) - 8*l^2*cos(phi(t))*diff(th(t), t)))/(4*l^2*sin(phi(t)))
+(2*(diff(psi(t), t)*R^2 - 4*cos(phi(t))*diff(th(t), t)*l^2)*diff(phi(t), t))/(sin(phi(t))*(R^2 + 4*l^2))
 
-$\frac{\dot\phi(2R^2\dot\psi+2R^2\dot\theta-R^2\cos(\phi)\dot\theta-8l^2\cos(\phi)\dot\theta)}{4l^2\sin(\phi)}$
- 
- 
 phiddv_sol =
  
-(2*l^2*sin(2*phi(t))*diff(th(t), t)^2 - 2*R^2*sin(phi(t))*diff(th(t), t)^2 + 4*g*l*sin(phi(t)) - 2*R^2*sin(phi(t))*diff(psi(t), t)*diff(th(t), t))/(R^2 + 4*l^2)
- 
- $\frac{2l^2\sin(2\phi)\dot\theta^2-2R^2\sin(\phi)\dot\theta^2+4gl\sin(\phi)-2R^2\sin\phi\dot\psi\dot\theta}{R^2+4l^2}$
+(2*l^2*sin(2*phi(t))*diff(th(t), t)^2 + 4*g*l*sin(phi(t)) - (R^2*sin(2*phi(t))*diff(th(t), t)^2)/2 - 2*R^2*sin(phi(t))*diff(psi(t), t)*diff(th(t), t))/(R^2 + 4*l^2)
 
 psiddv_sol =
  
--(diff(phi(t), t)*(2*R^2*diff(psi(t), t) + 2*R^2*diff(th(t), t) - 2*l^2*diff(th(t), t) - R^2*cos(phi(t))*diff(th(t), t) - 8*l^2*cos(phi(t))*diff(th(t), t) + 2*l^2*cos(phi(t))^2*diff(th(t), t)))/(4*l^2*sin(phi(t)))
-
-$-\frac{\dot\phi(2R^2\dot\psi+2R^2\dot\theta-2l^2\dot\theta)-R^2\cos(\phi)\dot\theta-8l^2\cos(\phi)\dot\theta+2l^2\cos^2(\phi)\dot\theta}{4l^2\sin(\phi)}$
-
+(diff(phi(t), t)*(R^2*diff(th(t), t) + 4*l^2*diff(th(t), t) - 2*R^2*cos(phi(t))*diff(psi(t), t) - R^2*cos(phi(t))^2*diff(th(t), t) + 4*l^2*cos(phi(t))^2*diff(th(t), t)))/(sin(phi(t))*(R^2 + 4*l^2))
+```
 We can see that these results are consistent.
 
 ***
@@ -323,7 +316,7 @@ From our free body diagram (Figure 3), we can write our net force as
 
 $$\mathbf{F} = -mg\hat{e}_3+F_X\hat{e}_1+F_y\hat{e}_2+F_z\hat{e}_3 = m{}^I\mathbf{a}_{G/O}$$
 
-$$-mg\hat{e}_3+F_X\hat{e}_1+F_y\hat{e}_2+F_z\hat{e}_3 = m(-l\dot{\theta}^2\hat{e}_r + l\dot{\theta}\dot{\phi}\cos(\theta)\hat{e}_\theta -l\dot{\phi}^2\hat{e}_\rho)\,\,\,\,\,(\star2)$$
+$$-mg\hat{e}_3+F_X\hat{e}_1+F_y\hat{e}_2+F_z\hat{e}_3 = m\big[(l\ddot\theta\sin(\phi) + 2l\dot\theta\dot\phi\cos(\phi))\hat{e}_\theta+l\ddot\phi\hat{e}_\phi-l\dot{\theta}^2\sin(\phi)\hat{e}_r-l\dot{\phi}^2\hat{e}_\rho\big]\,\,\,\,\,(\star2)$$
 
 If we dot $(\star2)$ with $\hat{e}_1$, we get
 
@@ -354,9 +347,9 @@ Finally, we are at the fun part! I created an animation of the spherical gyropen
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
   <video width="70%" controls>
-    <source src="{{ '/assets/images/2026-spherical-gyropendulum/m_anim_1.mp4' | relative_url }}" type="video/mp4">
+    <source src="{{ '/assets/images/2026-spherical-gyropendulum/gyropendulum_m_anim_1.mp4' | relative_url }}" type="video/mp4">
     Your browser does not support the video tag. Please download the video: 
-      <a href="{{ '/assets/images/2026-spherical-gyropendulum/m_anim_1.mp4' | relative_url }}">Download Video</a>
+      <a href="{{ '/assets/images/2026-spherical-gyropendulum/gyropendulum_m_anim_1.mp4' | relative_url }}">Download Video</a>
   </video>
 </div>
 
@@ -364,9 +357,9 @@ Additionally, using the calculated reaction force magnitudes, I created a Simuli
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
   <video width="70%" controls>
-    <source src="{{ '/assets/images/2026-spherical-gyropendulum/s_anim_1.mp4' | relative_url }}" type="video/mp4">
+    <source src="{{ '/assets/images/2026-spherical-gyropendulum/gyropendulum_s_anim_1.mp4' | relative_url }}" type="video/mp4">
     Your browser does not support the video tag. Please download the video: 
-      <a href="{{ '/assets/images/2026-spherical-gyropendulum/s_anim_1.mp4' | relative_url }}">Download Video</a>
+      <a href="{{ '/assets/images/2026-spherical-gyropendulum/gyropendulum_s_anim_1.mp4' | relative_url }}">Download Video</a>
   </video>
 </div>
 
@@ -403,18 +396,24 @@ Figures 6 and 7 below show the new graphs for the coordinates and reaction force
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
   <video width="70%" controls>
-    <source src="{{ '/assets/images/2026-spherical-gyropendulum/m_anim_2.mp4' | relative_url }}" type="video/mp4">
+    <source src="{{ '/assets/images/2026-spherical-gyropendulum/gyropendulum_m_anim_2.mp4' | relative_url }}" type="video/mp4">
     Your browser does not support the video tag. Please download the video: 
-      <a href="{{ '/assets/images/2026-spherical-gyropendulum/m_anim_2.mp4' | relative_url }}">Download Video</a>
+      <a href="{{ '/assets/images/2026-spherical-gyropendulum/gyropendulum_m_anim_2.mp4' | relative_url }}">Download Video</a>
   </video>
 </div>
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
   <video width="70%" controls>
-    <source src="{{ '/assets/images/2026-spherical-gyropendulum/s_anim_2.mp4' | relative_url }}" type="video/mp4">
+    <source src="{{ '/assets/images/2026-spherical-gyropendulum/gyropendulum_s_anim_2.mp4' | relative_url }}" type="video/mp4">
     Your browser does not support the video tag. Please download the video: 
-      <a href="{{ '/assets/images/2026-spherical-gyropendulum/s_anim_2.mp4' | relative_url }}">Download Video</a>
+      <a href="{{ '/assets/images/2026-spherical-gyropendulum/gyropendulum_s_anim_2.mp4' | relative_url }}">Download Video</a>
   </video>
 </div>
 
 As expected, since the disc is rotating much faster, the spherical gyropendulum primarily precesses and exhibits essentially no nutation.
+
+The MATLAB script and Simulink file can be downloaded here:
+
+[Download MATLAB script]({{ "_projects/2026-spherical-gyropendulum/MAE_2030_Portfolio.m" | relative_url }})
+
+[Download Simulink file]({{ "_projects/2026-spherical-gyropendulum/MAE_2030_Portfolio_sim.slx" | relative_url }})
