@@ -17,11 +17,21 @@ mathjax: true
 
 In this project, I derive the equations of motion of a spherical gyropendulum model both by hand and by the syms toolbox on MATLAB. Then, I numerically integrate the equations of motion to solve for the values of the pendulum coordinates and reaction forces over time. Lastly, I plot the results and simulate the pendulum motion through MATLAB and Simulink animations.
 
-We will model the system and define the reference frames and coordinates as shown in Figure 2. I modeled the rigid body as a pendulum rod of length $l$ with a thin disc of mass $m$ and radius $R$ at the end and ball joint on the other end. The disc has constant mass density. I chose to use a Body 3-2-3 rotation with coordinates $(\theta, \phi, \psi)_{\mathcal{B}}^{\mathcal{I}}$ and define inertial reference frame $\mathcal{I}\triangleq(O, \hat{e}_1, \hat{e}_2, \hat{e}_3)$, cylindrical rotating frame $\mathcal{C}\triangleq(O, \hat{e}_r, \hat{e}_\theta, \hat{e}_3)$, spherical rotating frame $\mathcal{S}\triangleq(O, \hat{e}_\phi, \hat{e}_\theta, \hat{e}_\rho)$, and body-fixed frame $\mathcal{B}\triangleq(G, \hat{b}_1, \hat{b}_2, \hat{e}_3)$.
+We will model the system and define the reference frames and coordinates as shown in Figure 2. I modeled the rigid body as a pendulum rod of length $l$ with a thin disc of mass $m$ and radius $R$ at the end and ball joint on the other end. The disc has constant mass density. I chose to use a Body 3-2-3 rotation with coordinates 
+$(\theta, \phi, \psi)_{\mathcal{B}}^{\mathcal{I}}$
+ and define inertial reference frame 
+ $\mathcal{I}\triangleq(O, \hat{e}_1, \hat{e}_2, \hat{e}_3)$
+ , cylindrical rotating frame 
+ $\mathcal{C}\triangleq(O, \hat{e}_r, \hat{e}_\theta, \hat{e}_3)$
+ , spherical rotating frame 
+ $\mathcal{S}\triangleq(O, \hat{e}_\phi, \hat{e}_\theta, \hat{e}_\rho)$
+ , and body-fixed frame 
+ $\mathcal{B}\triangleq(G, \hat{b}_1, \hat{b}_2, \hat{e}_3)$
+ .
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_rotation.png" alt="spherical gyropendulum rotation" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_rotation.png" alt="spherical gyropendulum rotation" width=600" />
     <figcaption align="center"><b>Figure 2: Spherical Gyropendulum Rotation Schematic</b></figcaption>
   </p>
 </figure>
@@ -86,20 +96,23 @@ We will use eventually Euler's 2nd Law to derive the equations of motion to syst
 
 To do this, we  will first calculate the moment of inertia tensor for the spinning disc.
 
-$$[\mathbb{I}_G]_\mathcal{S} = \int{||\mathbf{r}_{dm/G}||^2}
+$$[\mathbb{I}_G]_\mathcal{S} = \int{\bigg(||\mathbf{r}_{dm/G}||^2}
 \begin{bmatrix}
 1 & 0 & 0 \\
 0 & 1 & 0 \\
 0 & 0 & 1
 \end{bmatrix}
-_\mathcal{S}-[\mathbf{r}_{dm/G}]_\mathcal{S}[\mathbf{r}_{dm/G}]^T_\mathcal{S}\mathrm{d}m$$
+_\mathcal{S}-[\mathbf{r}_{dm/G}]_\mathcal{S}[\mathbf{r}_{dm/G}]^T_\mathcal{S}\bigg)\mathrm{d}m$$
 
-We can write $\mathbf{r}_{dm/G} = 
+We can write 
+$$\mathbf{r}_{dm/G} = 
 \begin{bmatrix}
 r\cos\theta' \\
 r\sin\theta' \\
 0
-\end{bmatrix} (0 < r < R, 0 < \theta' < 2\pi)$ and $\rho=\frac{m}{\pi R^2}$, using our model of constant mass density.
+\end{bmatrix} (0 < r < R, 0 < \theta' < 2\pi)$$
+
+and $\rho=\frac{m}{\pi R^2}$, using our model of constant mass density.
 
 Substituting, we have:
 
