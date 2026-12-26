@@ -10,7 +10,7 @@ mathjax: true
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_problem.png" alt="spherical gyropendulum problem" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_problem.png" alt="spherical gyropendulum problem" width="300" />
     <figcaption align="center"><b>Figure 1: Spherical Gyropendulum</b></figcaption>
   </p>
 </figure>
@@ -18,16 +18,16 @@ mathjax: true
 In this project, I derive the equations of motion of a spherical gyropendulum model both by hand and by the syms toolbox on MATLAB. Then, I numerically integrate the equations of motion to solve for the values of the pendulum coordinates and reaction forces over time. Lastly, I plot the results and simulate the pendulum motion through MATLAB and Simulink animations.
 
 We will model the system and define the reference frames and coordinates as shown in Figure 2. I modeled the rigid body as a pendulum rod of length $l$ with a thin disc of mass $m$ and radius $R$ at the end and ball joint on the other end. The disc has constant mass density. I chose to use a Body 3-2-3 rotation with coordinates 
-$(\theta, \phi, \psi)_{\mathcal{B}}^{\mathcal{I}}$
- and define inertial reference frame 
- $\mathcal{I}\triangleq(O, \hat{e}_1, \hat{e}_2, \hat{e}_3)$
- , cylindrical rotating frame 
- $\mathcal{C}\triangleq(O, \hat{e}_r, \hat{e}_\theta, \hat{e}_3)$
- , spherical rotating frame 
- $\mathcal{S}\triangleq(O, \hat{e}_\phi, \hat{e}_\theta, \hat{e}_\rho)$
- , and body-fixed frame 
- $\mathcal{B}\triangleq(G, \hat{b}_1, \hat{b}_2, \hat{e}_3)$
- .
+$$(\theta, \phi, \psi)_{\mathcal{B}}^{\mathcal{I}}$$
+and define inertial reference frame 
+$$\mathcal{I}\triangleq(O, \hat{e}_1, \hat{e}_2, \hat{e}_3)$$
+, cylindrical rotating frame 
+$$\mathcal{C}\triangleq(O, \hat{e}_r, \hat{e}_\theta, \hat{e}_3)$$
+, spherical rotating frame 
+$$\mathcal{S}\triangleq(O, \hat{e}_\phi, \hat{e}_\theta, \hat{e}_\rho)$$
+, and body-fixed frame 
+$$\mathcal{B}\triangleq(G, \hat{b}_1, \hat{b}_2, \hat{e}_\rho)$$
+.
 
 <figure>
   <p align="center">
@@ -39,10 +39,15 @@ $(\theta, \phi, \psi)_{\mathcal{B}}^{\mathcal{I}}$
 First, we will derive the following angular velocity vectors and direction cosine matrices in terms of our coordinates and reference frames, as they will come in handy later.
 
 $${}^\mathcal{I}\omega^\mathcal{C} = \dot{\theta}\hat{e}_3$$
+
 $${}^\mathcal{C}\omega^\mathcal{S} = \dot{\phi}\hat{e}_\theta$$
+
 $${}^\mathcal{S}\omega^\mathcal{B} = \dot{\psi}\hat{e}_\rho$$
+
 $${}^\mathcal{I}\omega^\mathcal{S} = {}^\mathcal{I}\omega^\mathcal{C} + {}^\mathcal{C}\omega^\mathcal{S} = \dot{\theta}\hat{e}_3 + \dot{\phi}\hat{e}_\theta$$
+
 $${}^\mathcal{I}\omega^\mathcal{B} = {}^\mathcal{I}\omega^\mathcal{S} + {}^\mathcal{S}\omega^\mathcal{B} = \dot{\theta}\hat{e}_3 + \dot{\phi}\hat{e}_\theta + \dot{\psi}\hat{e}_\rho$$
+
 $$[{}^\mathcal{I}\omega^\mathcal{B}]_\mathcal{S} = \dot{\theta}(\cos(\phi)\hat{e}_\rho-\sin(\phi)\hat{e}_\phi) + \dot{\phi}\hat{e}_\theta + \dot{\psi}\hat{e}_\rho = \begin{bmatrix}
 -\dot\theta\sin(\phi) \\
 \dot\phi \\
@@ -55,12 +60,14 @@ $${}^IC^C=
 \sin(\theta) & \cos(\theta) & 0 \\
 0 & 0 & 1
 \end{bmatrix}$$
+
 $${}^CC^S=
 \begin{bmatrix}
 \cos(\phi) & 0 & \sin(\phi) \\
 0 & 1 & 0 \\
 -\sin(\phi) & 0 & \cos(\phi)
 \end{bmatrix}$$
+
 $${}^IC^S={}^IC^C\,{}^CC^S=
 \begin{bmatrix}
 \cos(\theta)\cos(\phi) & -\sin(\theta) & \cos(\theta)\sin(\phi) \\
@@ -210,6 +217,7 @@ $$=-ml^2\dot{\theta}\sin(\phi)\hat{e}_\phi+ml^2\dot{\phi}\hat{e}_\theta$$
 Putting these results together, we get
 
 $${}^\mathcal{I}\mathbf{h}_{O} = {}^\mathcal{I}\mathbf{h}_{G} + {}^\mathcal{I}\mathbf{h}_{G/O}$$
+
 $$=\frac{mR^2}{4} \big[-\dot\theta\sin(\phi)\hat{e}_\phi + \dot\phi\hat{e}_\theta + 2(\dot\theta\cos(\phi) + \dot\psi)\hat{e}_\rho\big] - ml^2\dot{\theta}\sin(\phi)\hat{e}_\phi + ml^2\dot{\phi}\hat{e}_\theta$$
 
 Differentiating, we find
@@ -217,8 +225,10 @@ Differentiating, we find
 $${}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t}{}^\mathcal{I}\mathbf{h}_{O} = {}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t} \bigg(\frac{mR^2}{4}\big[-\dot\theta\sin(\phi)\hat{e}_\phi + \dot\phi\hat{e}_\theta + 2(\dot\theta\cos(\phi) + \dot\psi)\hat{e}_\rho\big] - ml^2\dot{\theta}\sin(\phi)\hat{e}_\phi + ml^2\dot{\phi}\hat{e}_\theta\bigg)$$
 
 $$=-\frac{mR^2}{4}\ddot\theta\sin(\phi)\hat{e}_\phi-\frac{mR^2}{4}\dot\theta\cos(\phi)\dot\phi\hat{e}_\phi-\frac{mR^2}{4}\dot\theta\sin(\phi)(\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho)$$
+
 $$+\frac{mR^2}{4}\ddot\phi\hat{e}_\theta-\frac{mR^2}{4}\dot\phi\dot\theta\hat{e}_r+\frac{mR^2}{2}(\ddot\theta\cos(\phi)-\dot\theta\sin(\phi)\dot\phi+\ddot{\psi})\hat{e}_\rho+\frac{mR^2}{2}(\dot\theta\cos(\phi)+\dot{\psi})
 (\dot\theta\sin(\phi)\hat{e}_\theta+\dot\phi\hat{e}_\phi)$$
+
 $$-ml^2\ddot\theta\sin(\phi)\hat{e}_\phi-ml^2\dot\theta\cos(\phi)\dot\phi\hat{e}_\phi-ml^2\dot\theta\sin(\phi)(\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho)+ml^2\ddot\phi\hat{e}_\theta-ml^2\dot\phi\dot\theta\hat{e}_r$$
 
 where we used the transport equation as follows:
@@ -349,7 +359,7 @@ Substituting the solutions for $\ddot\theta$, $\ddot\phi$, and $\ddot\psi$ into 
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_1f.png" alt="force graph 1" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_1f.png" alt="force graph 1" width="600" />
     <figcaption align="center"><b>Figure 5: Reaction Forces over time</b></figcaption>
   </p>
 </figure>
@@ -402,7 +412,7 @@ Figures 6 and 7 below show the new graphs for the coordinates and reaction force
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_2f.png" alt="force graph 2" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_2f.png" alt="force graph 2" width="600" />
     <figcaption align="center"><b>Figure 7: Reaction Forces over time 2</b></figcaption>
   </p>
 </figure>
