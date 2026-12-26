@@ -4,13 +4,13 @@ title: Spherical Gyropendulum
 order: 4
 description: Dynamics Analysis of a Spherical Gyropendulum System for MAE 2030
 technologies: [MATLAB, Simulink, LaTeX, Markdown]
-thumbnail: /assets/images/2026-spherical-gyropendulum/gyropendulum_problem.png
+thumbnail: /assets/images/2026-spherical-gyropendulum/gyropendulum_thumbnail.png
 mathjax: true
 ---
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum-problem.png" alt="spherical gyropendulum problem" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_problem.png" alt="spherical gyropendulum problem" width="400" />
     <figcaption align="center"><b>Figure 1: Spherical Gyropendulum</b></figcaption>
   </p>
 </figure>
@@ -21,7 +21,7 @@ We will model the system and define the reference frames and coordinates as show
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum-problem.png" alt="spherical gyropendulum problem" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_rotation.png" alt="spherical gyropendulum rotation" width="400" />
     <figcaption align="center"><b>Figure 2: Spherical Gyropendulum Rotation Schematic</b></figcaption>
   </p>
 </figure>
@@ -222,7 +222,7 @@ Now we are ready to apply Euler's 2nd Law about point O. Figure 3 shows the free
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum-FBD.png" alt="spherical gyropendulum FBD" width="400" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_FBD.png" alt="spherical gyropendulum FBD" width="400" />
     <figcaption align="center"><b>Figure 3: Spherical Gyropendulum Free Body Diagram</b></figcaption>
   </p>
 </figure>
