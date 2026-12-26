@@ -29,6 +29,7 @@ $$\mathcal{S}\triangleq(O, \hat{e}_\phi, \hat{e}_\theta, \hat{e}_\rho)$$
 $$\mathcal{B}\triangleq(G, \hat{b}_1, \hat{b}_2, \hat{e}_\rho)$$
 .
 
+
 <figure>
   <p align="center">
     <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_rotation.png" alt="spherical gyropendulum rotation" width=600" />
@@ -337,7 +338,7 @@ We can also solve for the reaction forces at the joint using Euler's 1st Law.
 
 From our free body diagram (Figure 3), we can write our net force as 
 
-$$\mathbf{F} = -mg\hat{e}_3+F_X\hat{e}_1+F_y\hat{e}_2+F_z\hat{e}_3 = m{}^I\mathbf{a}_{G/O}$$
+$$\mathbf{F} = -mg\hat{e}_3+F_x\hat{e}_1+F_y\hat{e}_2+F_z\hat{e}_3 = m{}^I\mathbf{a}_{G/O}$$
 
 $$-mg\hat{e}_3+F_x\hat{e}_1+F_y\hat{e}_2+F_z\hat{e}_3 = m\big[(l\ddot\theta\sin(\phi) + 2l\dot\theta\dot\phi\cos(\phi))\hat{e}_\theta+l\ddot\phi\hat{e}_\phi-l\dot{\theta}^2\sin(\phi)\hat{e}_r-l\dot{\phi}^2\hat{e}_\rho\big]\,\,\,\,\,(\star2)$$
 
@@ -360,7 +361,7 @@ Substituting the solutions for $\ddot\theta$, $\ddot\phi$, and $\ddot\psi$ into 
 <figure>
   <p align="center">
     <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_1f.png" alt="force graph 1" width="600" />
-    <figcaption align="center"><b>Figure 5: Reaction Forces over time</b></figcaption>
+    <figcaption align="center"><b>Figure 5: Reaction forces over time</b></figcaption>
   </p>
 </figure>
 
@@ -406,14 +407,14 @@ Figures 6 and 7 below show the new graphs for the coordinates and reaction force
 <figure>
   <p align="center">
     <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_2c.png" alt="coordinate graph 2" width="600" />
-    <figcaption align="center"><b>Figure 6: Coordinates over time 2</b></figcaption>
+    <figcaption align="center"><b>Figure 6: Coordinates over time (precess)</b></figcaption>
   </p>
 </figure>
 
 <figure>
   <p align="center">
     <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_graph_2f.png" alt="force graph 2" width="600" />
-    <figcaption align="center"><b>Figure 7: Reaction Forces over time 2</b></figcaption>
+    <figcaption align="center"><b>Figure 7: Reaction forces over time (precess)</b></figcaption>
   </p>
 </figure>
 
