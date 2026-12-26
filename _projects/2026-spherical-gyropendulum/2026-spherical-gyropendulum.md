@@ -32,7 +32,7 @@ $$\mathcal{B}\triangleq(G, \hat{b}_1, \hat{b}_2, \hat{e}_\rho)$$
 
 <figure>
   <p align="center">
-    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_rotation.png" alt="spherical gyropendulum rotation" width=600" />
+    <img src="{{ site.baseurl }}/assets/images/2026-spherical-gyropendulum/gyropendulum_rotation.png" alt="spherical gyropendulum rotation" width="600" />
     <figcaption align="center"><b>Figure 2: Spherical Gyropendulum Rotation Schematic</b></figcaption>
   </p>
 </figure>
@@ -209,7 +209,9 @@ $$[{}^\mathcal{I}\mathbf{h}_{G}]_\mathcal{S}=\frac{mR^2}{4}
 2(\dot\theta\cos(\phi)+\dot\psi)\hat{e}_\rho
 )$$
 
-Next, we we will find ${}^\mathcal{I}\mathbf{h}_{G/O}$ using its definition, ${}^\mathcal{I}\mathbf{h}_{G/O} \triangleq m_G\mathbf{r}_{G/O}\times{}^I\mathbf{v}_{G/O}$.
+Next, we we will find 
+$${}^\mathcal{I}\mathbf{h}_{G/O}$$ using its definition, 
+$${}^\mathcal{I}\mathbf{h}_{G/O} \triangleq m_G\mathbf{r}_{G/O}\times{}^I\mathbf{v}_{G/O}$$.
 
 $${}^\mathcal{I}\mathbf{h}_{G/O} = ml\hat{e}_\rho\times (l\dot{\theta}\sin(\phi)\hat{e}_\theta + l\dot{\phi}\hat{e}_\phi)$$
 
@@ -234,11 +236,9 @@ $$-ml^2\ddot\theta\sin(\phi)\hat{e}_\phi-ml^2\dot\theta\cos(\phi)\dot\phi\hat{e}
 
 where we used the transport equation as follows:
 
-${}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t}\hat{e}_\rho=(\dot{\theta}\hat{e}_3 + \dot{\phi}\hat{e}_\theta)\times\hat{e}_\rho=\dot\theta\sin(\phi)\hat{e}_\theta+\dot\phi\hat{e}_\phi$, 
-
-${}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t}\hat{e}_\phi=(\dot{\theta}\hat{e}_3 + \dot{\phi}\hat{e}_\theta)\times\hat{e}_\phi=\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho$, and
-
-${}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t}\hat{e}_\theta=\dot{\theta}\hat{e}_3\times\hat{e}_\theta=-\dot\theta\hat{e}_r$.
+$${}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t}\hat{e}_\rho=(\dot{\theta}\hat{e}_3 + \dot{\phi}\hat{e}_\theta)\times\hat{e}_\rho=\dot\theta\sin(\phi)\hat{e}_\theta+\dot\phi\hat{e}_\phi$$, 
+$${}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t}\hat{e}_\phi=(\dot{\theta}\hat{e}_3 + \dot{\phi}\hat{e}_\theta)\times\hat{e}_\phi=\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho$$, and
+$${}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t}\hat{e}_\theta=\dot{\theta}\hat{e}_3\times\hat{e}_\theta=-\dot\theta\hat{e}_r$$.
 
 ***
 
@@ -260,8 +260,10 @@ Applying Euler's 2nd law, we have
 $${}^\mathcal{I}\frac{\mathrm{d}}{\mathrm{d}t}{}^\mathcal{I}\mathbf{h}_{O} = \mathbf{M}_O$$
 
 $$-\frac{mR^2}{4}\ddot\theta\sin(\phi)\hat{e}_\phi-\frac{mR^2}{4}\dot\theta\cos(\phi)\dot\phi\hat{e}_\phi-\frac{mR^2}{4}\dot\theta\sin(\phi)(\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho)+\frac{mR^2}{4}\ddot\phi\hat{e}_\theta$$
+
 $$-\frac{mR^2}{4}\dot\phi\dot\theta\hat{e}_r+\frac{mR^2}{2}(\ddot\theta\cos(\phi)-\dot\theta\sin(\phi)\dot\phi+\ddot{\psi})\hat{e}_\rho+\frac{mR^2}{2}(\dot\theta\cos(\phi)+\dot{\psi})
 (\dot\theta\sin(\phi)\hat{e}_\theta+\dot\phi\hat{e}_\phi)-ml^2\ddot\theta\sin(\phi)\hat{e}_\phi$$
+
 $$-ml^2\dot\theta\cos(\phi)\dot\phi\hat{e}_\phi-ml^2\dot\theta\sin(\phi)(\dot\theta\cos(\phi)\hat{e}_\theta-\dot\phi\hat{e}_\rho)+ml^2\ddot\phi\hat{e}_\theta-ml^2\dot\phi\dot\theta\hat{e}_r = lmg\sin(\phi)\hat{e}_\theta\,\,\,\,\,(\star1)$$
 
 If we dot this equation $(\star1)$ with $\hat{e}_\phi$, we find
@@ -322,6 +324,7 @@ Now that we have the equations of motion, we are ready to numerically integrate 
 | $\dot\phi_0$ (rad/s) | -1 |
 | $\psi_0$ (rad) | 0 |
 | $\dot\psi_0$ (rad/s) | 50 |
+{: style="width: 70%; margin: 20px auto;"}
 
 Integrating and plotting the three coordinates as a function of time gives Figure 4.
 
@@ -377,7 +380,7 @@ Finally, we are at the fun part! I created an animation of the spherical gyropen
   </video>
 </div>
 
-Additionally, using the calculated reaction force magnitudes, I created a Simulink animation that displays the magnitudes of the x, y, and z components of the reaction force throughout the pendulum motion.
+Additionally, using the calculated reaction force magnitudes, I created a Simulink animation that displays the magnitudes of the x, y, and z components (red, green, and blue arrows, respectively) of the reaction force throughout the pendulum motion.
 
 <div style="display: flex; justify-content: center; margin: 20px 0;">
   <video width="70%" controls>
@@ -401,6 +404,7 @@ The above videos showed quite a bit of oscillation in the pendulum. Table 2 show
 | $\dot\phi_0$ (rad/s) | 0 |
 | $\psi_0$ (rad) | 0 |
 | $\dot\psi_0$ (rad/s) | 200 |
+{: style="width: 70%; margin: 20px auto;"}
 
 Figures 6 and 7 below show the new graphs for the coordinates and reaction force component magnitudes over time, and the two videos below that show the plot3 and Simulink animations of the pendulum.
 
