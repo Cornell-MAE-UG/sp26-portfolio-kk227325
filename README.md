@@ -49,7 +49,7 @@ Below is a table of contents of <a href="{{ "/projects/" | relative_url }}">my p
     </tr>
     <tr>
       <td style="padding: 12px;"><b>MAE 2030 Dynamics</b></td>
-      <td style="padding: 12px;">TBD</td>
+      <td style="padding: 12px;">Spherical Gyropendulum</td>
     </tr>
   </tbody>
 </table>

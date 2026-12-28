@@ -19,11 +19,11 @@ permalink: /cv/
 ---
 
 #### Education
-- **Cornell University**, Ithaca, NY
+- **Cornell University**, Duffield College of Engineering, Ithaca, NY
   *Candidate for a Bachelor of Science, Mechanical Engineering*  
-  GPA: 4.26/4.00 | Expected graduation: May 2029
+  GPA: 4.273/4.00 | Expected graduation: December 2028
 
-- **ʻIolani School** , Honolulu, HI
+- **ʻIolani School**, Honolulu, HI
   *High School Diploma*  
   Weighted GPA: 4.44 / Unweighted GPA: 4.00/4.00 | Graduated: June 2025
 
@@ -31,11 +31,12 @@ permalink: /cv/
 
 #### Experience
 - <table width="100%" style="vertical-align: middle; display: inline-table;" border="0"><tr><td align="left"><b>Cornell University AutoBoat Project Team</b>, Ithaca, NY</td><td align="right">November 2025 – present</td></tr></table>
-  - Contribute to an autonomous boat project for the RoboBoat competition, collaborating with 60+ members
-  - Lead the R&D process of object delivery system, CAD with SOLIDWORKS and Fusion 360, fabricate using 3D-printers, machines, and electrical soldering, code Arduino microcontrollers, and conduct testing
-  - Engineered racquetball feeder and launching mechanisms with a focus on reliability and DFMA principles
-  - Implemented robust top-down modeling and parametric design intent in CAD models
-  - Produced comprehensive technical documentation for continuity of knowledge with future members
+  -	Contribute to an autonomous boat project for the RoboBoat competition, collaborating with 60+ members
+  -	Lead the R&D process of object delivery systems; fabrication using 3D printers, machines, and soldering
+  -	200+ hrs of CAD with SOLIDWORKS and Fusion 360; Arduino microcontroller coding; validation testing
+  -	Engineer waterproof enclosures and feeder & launcher mechanisms, achieving 2.9% relative precision
+  -	Implement robust top-down modeling and parametric design intent in CAD models using DFMA
+  -	Produce comprehensive technical documentation for continuity of knowledge with future members
 
 ---
 #### Certifications
@@ -56,19 +57,27 @@ permalink: /cv/
 
 #### Professional Experience
 - <table width="100%" style="vertical-align: middle; display: inline-table;" border="0"><tr><td align="left"><b>Audio Visual Support Assistant</b>, Cornell University, Ithaca, NY </td><td align="right">September 2025 – present</td></tr></table>
-  -	Deliver in-classroom technical support for 5000+ faculty and students
-  - Rapidly respond to help desk tickets; provide on-site troubleshooting for hardware & software issues
-  - Execute proactive testing to curb classroom technical failures by 50%
-  - Conduct room improvement tasks to maintain and upgrade systems to align with the latest technologies
+  -	Deliver on-demand, in-classroom and remote technical support for 5000+ faculty and students
+  -	Rapidly respond to help desk tickets; provide on-site troubleshooting for hardware & software issues
+  -	Execute daily proactive testing to curb classroom technical failures by 50%
+  -	Conduct room improvement tasks to maintain and upgrade systems to align with the latest technologies
 
 ---
 
 #### Leadership Experience/Community Service
-- <table width="100%" style="vertical-align: middle; display: inline-table;" border="0"><tr><td align="left"><b>Internal Logistics Director</b>, Science Olympiad at Cornell, Ithaca, NY</td><td align="right">September 2025 – present</td></tr></table>
-  - Manage logistics of biannual Science Olympiad tournaments, serving 1000+ middle & high school students
-  - Coordinate large-scale venue reservations, communicate with facilities staff, and create day-of schedules
-  - Collaborate with the E-board weekly to plan 20+ STEM events and support a team of 100+ members
-  - Support youth STEM initiatives through local outreach with Science Olympiad Inc. and Ithaca SMArTS
+<b>Science Olympiad at Cornell</b>, Ithaca, NY
+- <table width="100%" style="vertical-align: middle; display: inline-table;" border="0"><tr><td align="left"><b>Vice President</b></td><td align="right">October 2026 – present</td></tr></table>
+  -	Lead planning for biannual Science Olympiad tournaments serving 1000+ middle & high school students
+  -	Direct E-board operations to manage a team of 100+ members and plan 20+ STEM competition events
+  -	Support youth STEM initiatives through local outreach with Science Olympiad Inc. and Ithaca SMArTS
+- <table width="100%" style="vertical-align: middle; display: inline-table;" border="0"><tr><td align="left"><b>Internal Logistics Director</b></td><td align="right">April 2026 – present</td></tr></table>
+  -	Coordinate large-scale venue reservations, safety protocols, signage, and comprehensive day-of schedules
+  -	Present operational needs to campus partners and facilities staff to secure event resources
+- <table width="100%" style="vertical-align: middle; display: inline-table;" border="0"><tr><td align="left"><b>Safety Officer</b></td><td align="right">September 2025 – April 2026</td></tr></table>
+  - Updating and presenting safety guidelines to event supervisors. 
+  - Providing rapid response to safety incidents regarding corrosive chemicals, glassware, and high-velocity objects.
+- <table width="100%" style="vertical-align: middle; display: inline-table;" border="0"><tr><td align="left"><b>Event Supervisor</b></td><td align="right">September 2025 – February 2026</td></tr></table>
+  • Designing competitive exams for the Codebusters and Write It Do It events at the middle and high school level
 
 ---
 

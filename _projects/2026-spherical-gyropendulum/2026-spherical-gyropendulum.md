@@ -148,7 +148,7 @@ r^2 & 0 & 0 \\
 \end{bmatrix}_\mathcal{S}
 -\begin{bmatrix}
 r^2\cos^2\theta' & r^2\sin\theta'cos\theta' & 0\\
-r^2\sin\theta'cos\theta' & r^2\sin^2\theta' & 0\\
+r^2\sin\theta'\cos\theta' & r^2\sin^2\theta' & 0\\
 0 & 0 & 0
 \end{bmatrix}_\mathcal{S}
 \bigg)r\mathrm{d}r\mathrm{d}\theta'$$
@@ -278,7 +278,7 @@ $$-\frac{mR^2}{4}\dot\theta^2\sin(\phi)\cos(\phi)+\frac{mR^2}{4}\ddot\phi+\frac{
 
 $$\Rightarrow\ddot\phi=\frac{R^2\dot\theta^2\sin(\phi)\cos(\phi)-2R^2(\dot\theta\cos(\phi)+\dot{\psi})\dot\theta\sin(\phi)+4l^2\dot\theta^2\sin(\phi)\cos(\phi)+4gl\sin(\phi)}{R^2+4l^2}$$
 
-$$\Rightarrow\boxed{\ddot\phi=\frac{2l^2\dot\theta^2\sin(2\phi)-R^2\dot\theta^2\sin(\phi)\cos(\phi)+4gl\sin(\phi)-2R^2\sin(\phi)\dot{\psi}\dot\theta}{R^2+4l^2}}$$
+$$\Rightarrow\boxed{\ddot\phi=\frac{4l^2\dot\theta^2\sin(\phi)\cos(\phi)-R^2\dot\theta^2\sin(\phi)\cos(\phi)+4gl\sin(\phi)-2R^2\sin(\phi)\dot{\psi}\dot\theta}{R^2+4l^2}}$$
 
 Lastly, taking the dot product of  $(\star1)$ with $\hat{e}_\rho$, we get
 
