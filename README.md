@@ -6,7 +6,7 @@ permalink: /readme/
 
 ## MAE Portfolio
 
-This portfolio contains an overview of my coursework, highlighting samples across the engineering classes I have taken during my undergraduate career in the Sibley School of Mechanical and Aerospace Engineering at Cornell University.
+This portfolio contains projects that highlight the engineering skills I have learned from my coursework as part of the Sibley School of Mechanical and Aerospace Engineering at Cornell University.
 
 This portfolio also contains my technical documentation and reports contributed to the Cornell AutoBoat project team and other projects.
 
