@@ -21,7 +21,7 @@ permalink: /cv/
 #### Education
 - **Cornell University**, Duffield College of Engineering, Ithaca, NY
   *Candidate for a Bachelor of Science, Mechanical Engineering*  
-  GPA: 4.273/4.00 | Expected graduation: December 2028
+  GPA: 4.27/4.00 | Expected graduation: December 2028
 
 - **ʻIolani School**, Honolulu, HI
   *High School Diploma*  
